@@ -1,5 +1,409 @@
 [
  {
+  "id": "7e32a2f9028a4bc2",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XdFhEY0t1X3EtU2U3NjdOaGdLSVdTVFFLbl82aW54REw0TkxNeDZUNnVySnVZUEZuNnpSZDFMZUVZZm5zUVl2YW9XSmlnQjhTdkdn?oc=5",
+  "title_cn": "智神星二号定档2027年9月首飞，星河动力运力谱系拉到58吨",
+  "date": "2026-12-09",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Space Pioneer's Mizar-2 Set for 2027 Launch, Payload Capacity Expanded to 58 Tons",
+  "summary_en": "Space Pioneer (星河动力) has scheduled the maiden flight of its Mizar-2 (智神星二号) heavy-lift rocket for September 2027. The company is expanding its launch vehicle portfolio to include a 58-ton payload capacity, marking a significant step in China's commercial space infrastructure development.",
+  "companies": [
+   "Space Pioneer"
+  ]
+ },
+ {
+  "id": "037939f226919376",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+  "title_cn": "美国国会拟在2027年国防授权法案中封堵中国AI芯片出口漏洞",
+  "date": "2026-12-09",
+  "sector": "Semiconductors",
+  "news_type": "Policy",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "US Congress to Weigh 2027 Defence Bill Plugging China AI Chip Export Loopholes",
+  "summary_en": "The US House of Representatives is considering the Fiscal Year 2027 National Defence Authorisation Act (NDAA) to close remaining loopholes in the chip export regime. The legislation aims to block top-tier Nvidia AI processors from entering China and urges allies to cut off maintenance for chip tools supplied to Chinese foundries. This marks a significant escalation in US efforts to restrict advanced semiconductor technology access.",
+  "companies": [
+   "Nvidia"
+  ]
+ },
+ {
+  "id": "d59d5055420dfe8a",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+  "title_cn": "海光信息将发布新款GPU，算力媲美国际主流产品",
+  "date": "2026-12-09",
+  "sector": "Semiconductors",
+  "news_type": "Product",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "China's Hygon to unveil new GPU that rivals 'international mainstream' products",
+  "summary_en": "Chinese chipmaker Hygon is set to unveil its next-generation GPU, the DCU-4G, later this month. The company claims the chip will rival international mainstream products in computing cluster performance. The launch is accompanied by a new line of supernode clusters based on the DCU-4G. This move occurs as China's leading GPU makers accelerate product roll-outs amid tightening US chip restrictions.",
+  "companies": [
+   "Hygon"
+  ]
+ },
+ {
+  "id": "5d3c86696eb4dcd5",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BeWNJbk9IX3VHMW91TjNnUDRIcFQ5eWswZ1BLcWtZeDJ6eVRpRmlRdHJnaFNnNnJ1MmVuMEg4MWxsN2ktMVRkVnFpa3h0LTBBdl9BNA?oc=5",
+  "title_cn": "千问创作上线HappyWan，首次生成限时免费",
+  "date": "2026-12-09",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Qwen Creative Launches HappyWan with Limited-Time Free Generation",
+  "summary_en": "Alibaba's Qwen Creative platform has launched a new service called HappyWan. The company is offering limited-time free access for initial content generation tasks. This represents a product rollout and promotional strategy for their AI creative tools.",
+  "companies": [
+   "Alibaba"
+  ]
+ },
+ {
+  "id": "a4847a846da24ec1",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHNsaU9EbmdYTkVzV0JFU0tmTjlpRk5ubnlYSEhrbm5aVmJOczluT3g5LWVXQVZQcjlTbkNBVXFLMWhwNUJnSm5xNHllbl9uSjNCdzFfZGF2SkxXRDNsT2NWbFNKa3NsNUZIM1A3Y1VlMWtmUW1Uekw5UUpoeWhoUA?oc=5",
+  "title_cn": "【粤开生物医药】中国创新药行业点评：出海交易放量叠加盈利拐点，板块逻辑转向业绩兑现",
+  "date": "2026-12-09",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Chinese Innovative Drug Industry Review: Export Transactions Surge and Profit Inflection Point",
+  "summary_en": "A research report by Guangdong Kai Securities (Yuekai Biomedicine) analyzes the Chinese innovative drug sector. It highlights a surge in cross-border licensing deals and an upcoming inflection point in profitability, signaling a shift in market logic towards actual earnings realization.",
+  "companies": [
+   "Guangdong Kai Securities"
+  ]
+ },
+ {
+  "id": "320f062733f945d5",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tdXFSeFAtVV9zb3luMVYzX3RIXzVZREROTjg5Zkg0Wl90UDd3M2wxb0JLS1ZHYUFQaklCOVpwRmtpSVRqY1VKdEdYWHNienQ0aDRvaHBEN25vV1RDVUUwUGhjeGlaTW5NX2xpUmFNd2xFRVlsZGpkZUxMRk1UZw?oc=5",
+  "title_cn": "Citeline最新报告 | 中国生物制药新启动临床试验数量全球第六位",
+  "date": "2026-12-09",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Citeline Report: China Ranks Sixth Globally in New Clinical Trials for Biopharma",
+  "summary_en": "According to a latest report by Citeline, China ranks sixth globally in the number of new clinical trials initiated in the biopharmaceutical sector. The data highlights China's significant volume in early-stage drug development activity.",
+  "companies": [
+   "Citeline"
+  ]
+ },
+ {
+  "id": "4e8b12701184678d",
+  "url": "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial",
+  "title_cn": "NeuroXess启动Triple-F语音脑机接口GCP注册临床试验",
+  "date": "2026-12-09",
+  "sector": "Biotech",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "NeuroXess Starts GCP Registrational Trial of Triple-F Speech Brain-Computer Interface",
+  "summary_en": "NeuroXess has initiated a Good Clinical Practice (GCP) registrational trial for its fully implanted, fully wireless Triple-F speech brain-computer interface (BCI). The trial is being conducted at Huashan Hospital and targets patients suffering from severe speech impairment.",
+  "companies": [
+   "NeuroXess",
+   "Huashan Hospital"
+  ]
+ },
+ {
+  "id": "7fd231e0656ec449",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfcm42clJuUFNxeUJZam0xcmJWNF9HcHg4a2RQVm9jeTdMUzExbjBXWjRGMk1qVzluVnB2QWJiaWtBTVJqQ0lFdEw5UU1tRjRLRnc?oc=5",
+  "title_cn": "中国电信新公司揭牌，从出席领导看，级别还是挺高的……",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "China Telecom Unveils New Subsidiary",
+  "summary_en": "China Telecom has officially unveiled a new subsidiary. The high-level attendance of executives at the ceremony indicates the strategic importance of the entity, though specific business focus and operational details are not provided in the source text.",
+  "companies": [
+   "China Telecom"
+  ]
+ },
+ {
+  "id": "2cada1aec27181d1",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IZHpHNmllRl9rRHkxZnRkbU5Ed2JJS1BaNWNPTzhwZ1dkUDBxNlFlWERZcHlWRzBJZGFvS1BRdENGcHJNRVl6TjR6NzRnRzN2LUE?oc=5",
+  "title_cn": "联手智谱，深耕场景，中国联通国产“芯、模、用”布局比你想的深",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "China Unicom and Zhipu AI Deepen Domestic 'Chip-Model-App' Layout",
+  "summary_en": "China Unicom partners with Zhipu AI to advance a domestic strategy integrating chips, AI models, and applications. The collaboration aims to deepen the deployment of local technology across specific industry scenarios, reflecting a broader push for indigenous infrastructure in telecommunications.",
+  "companies": [
+   "China Unicom",
+   "Zhipu AI"
+  ]
+ },
+ {
+  "id": "5129a92648b9107e",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxWFJVRWF2cEZScTRSU3FzTHNkTEsxREdydVpIakQ5Vzd0TWliLXVmVlF0WFVMV1lVT25UTzdhZ0hBcnhVS1FrWTFfUHdwenJlQ2hN?oc=5",
+  "title_cn": "西部数据推出TrackFlex技术，降低UltraSMR应用门槛，为云和AI服务提供商带来更具经济可扩展性的容量",
+  "date": "2026-12-09",
+  "sector": "Semiconductors",
+  "news_type": "Product",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "Western Digital Launches TrackFlex Technology to Lower UltraSMR Adoption Barriers for Cloud and AI Providers",
+  "summary_en": "Western Digital introduced TrackFlex technology, a solution designed to reduce the implementation barriers for Ultra-SMRA (Ultra Shingled Magnetic Recording) drives. The technology aims to provide cloud and AI service providers with more economically scalable storage capacity.",
+  "companies": [
+   "Western Digital"
+  ]
+ },
+ {
+  "id": "12de8fa74f15c6f8",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xcmFDSTBOQVZIbzZLN2YzMVFmX0pvYkNoSU42MXlrYnNwNEFaT09BenMya2N0U1N6ekd2NDMzTDRqODJBQTVLc0JUTjRwNWJrLWI4SlRiUmlnc0Vh?oc=5",
+  "title_cn": "破局端侧AI“三元悖论”，炬芯科技发布第二代存内计算NPU",
+  "date": "2026-12-09",
+  "sector": "Semiconductors",
+  "news_type": "Product",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "Allwinner Releases Second-Generation In-Memory Computing NPU to Break Edge AI Trilemma",
+  "summary_en": "Allwinner Technology has launched its second-generation in-memory computing NPU. The product aims to address the 'trilemma' of edge AI, likely balancing performance, power efficiency, and cost for on-device inference tasks.",
+  "companies": [
+   "Allwinner"
+  ]
+ },
+ {
+  "id": "f3acbaad299989ee",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FeVNTMUF4ZmdaTW5FS3RyckNvdFZnNlYyRXZhMlRfWm1CN1Rha3FPbGZEWXNiWnUtV3RwUXpuZ0k3THVZbHRvWA?oc=5",
+  "title_cn": "小鹏GX超级增程创吉尼斯纪录 跨越海拔差6035米",
+  "date": "2026-12-09",
+  "sector": "Green Tech",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "XPeng GX Super Extended-Range Vehicle Sets Guinness World Record Crossing 6,035m Altitude Difference",
+  "summary_en": "XPeng's GX super extended-range vehicle set a Guinness World Record by crossing an altitude difference of 6,035 meters. The achievement highlights the performance capabilities of XPeng's hybrid powertrain technology in extreme terrain conditions.",
+  "companies": [
+   "XPeng"
+  ]
+ },
+ {
+  "id": "e08b6151e4fb6a47",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5uLWs0M0VhekpUM1NMN0RNZXRBNkhxSTFJQzhLN0JqOEF2U01RZi1hdWg4cWdmRkRzOU1lYU0wRXZnNG1uSXhTSg?oc=5",
+  "title_cn": "生数科技开源ViduS3实时视频模型 消费级GPU可跑1080p",
+  "date": "2026-12-09",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Shengshu Technology Open-Sources ViduS3 Real-Time Video Model for Consumer GPUs",
+  "summary_en": "Shengshu Technology has open-sourced its ViduS3 real-time video generation model. The model is optimized to run on consumer-grade GPUs, supporting 1080p resolution output. This release aims to lower the hardware barrier for high-quality AI video synthesis.",
+  "companies": [
+   "Shengshu Technology"
+  ]
+ },
+ {
+  "id": "8512dce227e3d3a4",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Sm54eWFFVi0tNFdGZFBBNGdwQ0Y0STFYUlgwdjV3c1diVDJFRkNmcFFEV21ZQWt0ME9VQjZfRDctWG5WN2ZMZDNWRHdNWVRGNE01VWEwbXpERmc?oc=5",
+  "title_cn": "中国航天科技集团有限公司携近百项高新科技成果亮相",
+  "date": "2026-12-09",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "cinn.cn",
+  "source_cn": "中国工业新闻网",
+  "source_en": "China Industry News",
+  "source_tier": 1,
+  "title_en": "CASC Showcases Nearly 100 High-Tech Achievements",
+  "summary_en": "China Aerospace Science and Technology Corporation (CASC) displayed nearly 100 high-tech scientific and technological achievements at an exhibition. The specific technologies, applications, or commercial details of these items were not provided in the source text.",
+  "companies": [
+   "CASC"
+  ]
+ },
+ {
+  "id": "b1ae77e8004e31c5",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rdTNqOWhTQWdoVGVQa0Y0TUZMcnZOSlZtZEZjQmh3SWtuci1sdFFVSmNIeTh4eDlMRi05NnljeDFQNzdiRHBOMWVkR3VkQ0ZlVkVHRzNEeVZubUk?oc=5",
+  "title_cn": "航空应急救援装备“国家队”体系化亮相第16届航展",
+  "date": "2026-12-09",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "cinn.cn",
+  "source_cn": "中国工业新闻网",
+  "source_en": "China Industry News",
+  "source_tier": 1,
+  "title_en": "National Team of Aviation Emergency Rescue Equipment Systematically Debuts at the 16th Airshow",
+  "summary_en": "Aviation emergency rescue equipment developed by China's national aerospace entities was systematically displayed at the 16th China International Aerospace and Electronics Exhibition. The exhibition showcased a comprehensive range of specialized rescue aircraft and support systems.",
+  "companies": []
+ },
+ {
+  "id": "a22426d372088472",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBY2h3MnNtMlA1SmM1dHh1RW1qNjVtc0h2MU14SVNwcFhCNkdsWjVRQnU0cTI5OU9pclRYczV3a1A5NC13c2JvWHpTTm9sZ2dXVmF6MDRyTnRJcnpPWTRUSUVn?oc=5",
+  "title_cn": "11月汽车销量前十仅一款燃油车",
+  "date": "2026-12-09",
+  "sector": "Green Tech",
+  "news_type": "Product",
+  "source_domain": "cinn.cn",
+  "source_cn": "中国工业新闻网",
+  "source_en": "China Industry News",
+  "source_tier": 1,
+  "title_en": "Only One ICE Vehicle in Top 10 Auto Sales for November",
+  "summary_en": "In November, only one internal combustion engine (ICE) vehicle appeared in the top ten best-selling cars in China. The majority of the top ten spots were occupied by new energy vehicles (NEVs), highlighting the rapid market shift away from traditional fuel-powered cars toward electrified alternatives.",
+  "companies": []
+ },
+ {
+  "id": "01093fad2535fcff",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tdXZsNzJQWnFWUGZKaVFIY0llbG55OVFSZ0lpZkNCM2RYOTI5TjdrYWV3a3NXWFJYX0lQa3hsMVNKMkhrUlBfd2gxQXYwLWJqQ01GQW9Udm1hcGdNd0pOOGhGM1U?oc=5",
+  "title_cn": "燃油车需求加速萎缩 11月新能源汽车零售渗透率首次突破七成",
+  "date": "2026-12-09",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "caixin.com",
+  "source_cn": "财新",
+  "source_en": "Caixin",
+  "source_tier": 1,
+  "title_en": "ICE Demand Shrinks as NEV Retail Penetration Hits 70% in November",
+  "summary_en": "In November, China's new energy vehicle (NEV) retail market penetration rate surpassed 70% for the first time. This milestone coincides with an accelerated decline in demand for internal combustion engine vehicles. The data highlights a rapid structural shift in the Chinese automotive market towards electrification.",
+  "companies": []
+ },
+ {
+  "id": "6a7876c42d8498cd",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JLXJ4NUpleFRVQmdWdlJfVlJudVVKVXJTUG5GVnlpRDE4VEdueThsTU4wX05Uc09sRTdSTktobElydEdzdmJpSmtnSUxjTjlMdWRSNFZpSUxRVkE?oc=5",
+  "title_cn": "江苏移动“盐农云”筑起乡村振兴数字底座",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Jiangsu Mobile Builds Digital Foundation for Rural Revitalization with 'Yannong Cloud'",
+  "summary_en": "Jiangsu Mobile launched the 'Yannong Cloud' platform to establish a digital infrastructure base supporting rural revitalization in the province. The initiative focuses on providing cloud-based services and connectivity solutions tailored for agricultural and rural development.",
+  "companies": [
+   "China Mobile Jiangsu"
+  ]
+ },
+ {
+  "id": "263b77e0818061bb",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxR2lQb3NMRlBOWkVpOHU0cU1na1VtWXE3Qkw2YnBPbGxFZWYtQ2lxWmNzSkhIVC1za2wteFBlbG5jakh2ai0tMml2RXd4aGFmQlRfdTk1RE53X00?oc=5",
+  "title_cn": "跨界追“光”：阿莱德拟3.6亿元收购光模块外壳制造商",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Capital",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Alder to Acquire Optical Module Housing Manufacturer for 360 Million RMB",
+  "summary_en": "Alder (阿莱德) plans to acquire an optical module housing manufacturer for approximately 360 million RMB. This cross-sector move targets the supply chain for optical components used in data communications and networking infrastructure.",
+  "companies": [
+   "Alder"
+  ]
+ },
+ {
+  "id": "e8eb8d1ae35f1a1b",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16cDBGdVZVbVhHX2h4ZjdUcUJQSlJsVjBtSGh4NTdBZTR2cGQ2VURXZF84dDRlYm14TnlKaldlUk9DbHMzaDE0OXBpMS1IV1BFWHc?oc=5",
+  "title_cn": "东山精密51亿元加码光模块、光芯片等项目",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Dongshan Precision Invests 5.1 Billion RMB in Optical Modules and Chips",
+  "summary_en": "Dongshan Precision (Jiangsu Dongshan Precision Manufacturing Co., Ltd.) announced an investment of 5.1 billion RMB to expand production capacity for optical modules and optical chips. The move signals a strategic push into the optical communications supply chain, aiming to scale up manufacturing capabilities for these critical components used in data centers and telecommunications infrastructure.",
+  "companies": [
+   "Dongshan Precision"
+  ]
+ },
+ {
+  "id": "ca973185d85433af",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UQWRaeVhiamJIaEFiYzlSRmFnd0JtbFR3dllNcFA5bHI3MU1oU2ZoNXlqejdJNzFUcGtob0dXX0JmVmlWSUx3dDNlR3R1TWVVQmc?oc=5",
+  "title_cn": "中国电信2026年智算超节点集采落地：规模近253亿元，6厂商入围",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "China Telecom 2026 Intelligent Computing Super Node Procurement: Nearly 25.3 Billion RMB, 6 Vendors Shortlisted",
+  "summary_en": "China Telecom has finalized its 2026 procurement for intelligent computing super nodes with a total value of approximately 25.3 billion RMB. Six vendors have been shortlisted to participate in this large-scale infrastructure project aimed at expanding AI computing capacity.",
+  "companies": [
+   "China Telecom"
+  ]
+ },
+ {
+  "id": "4cb70ebb2be21060",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4weTZwclY2Y2I1QW9YbTFvbWlDZkRJLXFmWU9samxza19PVzl0b2E1ZmJ5Qkw4X2hoc245WUtRaDd2a1M3N0NaY2xpTlRySXNNX2c?oc=5",
+  "title_cn": "腾讯领投奇算光启超5亿元融资 创始人曾参与“九章”研究",
+  "date": "2026-12-09",
+  "sector": "Quantum",
+  "news_type": "Capital",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Tencent Leads Over 500 Million RMB Investment in Qisuan Guangqi",
+  "summary_en": "Tencent led an investment of over 500 million RMB in Qisuan Guangqi. The company's founder previously participated in the research of 'Jiuzhang', a quantum computing project associated with USTC.",
+  "companies": [
+   "Tencent",
+   "Qisuan Guangqi"
+  ]
+ },
+ {
+  "id": "f7df810d53501b1d",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBteTFuWDRFNW5hSmVXMWZodUdIMkh2OEtnOXV2MzRsLXJ1THdWRmlyMjY1a2VSTm9tQWJpRjZrNkVYUHVBcTZvbUVZejdqN3k1eUE?oc=5",
+  "title_cn": "张平：以PCDE闭环，探索兼容并超越香农的语义通信新范式",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Breakthrough",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Zhang Ping: Exploring a Semantic Communication Paradigm Compatible with and Beyond Shannon via PCDE Closed Loop",
+  "summary_en": "Professor Zhang Ping proposes a new semantic communication paradigm based on a PCDE (Perception, Comprehension, Decision, Execution) closed loop. The research aims to develop a framework compatible with and surpassing the traditional Shannon information theory limits for future connectivity.",
+  "companies": []
+ },
+ {
+  "id": "2d5ef4077b11531e",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Qm9yampwZHNNSDduQUtoWGlXZ1FTZmQwT2ZFZ0daMEZyQkR1UFpnSXVacEdQU1hWazdSYWl6U2UwMW1wVk9ScC1XMnl6VEww?oc=5",
+  "title_cn": "大唐联仪亮相中国电信AI终端合作论坛，获评年度终端测试质量卓越奖并加入6G终端创新子联盟",
+  "date": "2026-12-09",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Datang Linktest Wins Award and Joins China Telecom's 6G Terminal Innovation Sub-Alliance",
+  "summary_en": "Datang Linktest was recognized with the Annual Terminal Testing Quality Excellence Award at China Telecom's AI Terminal Cooperation Forum. The company also joined the 6G Terminal Innovation Sub-Alliance, aligning its testing capabilities with China Telecom's next-generation network development.",
+  "companies": [
+   "Datang Linktest",
+   "China Telecom"
+  ]
+ },
+ {
   "id": "f6457abd2e66420b",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN08xc2czeGtteUd0VzhIeENnWXRzZG9DUGZpeXA4TGFFaTJ1THVsaFZxcWhjTEVlMFhYajhvdjhfcGZVV0N4QkM5M3RabVU3MDV3a1FEQ3kzallNYi1UT3lsWU9SS3FaMU5iM1dJaEowdTVoU3U5Q1NGaFpJVVhOYw?oc=5",
   "title_cn": "对话健康中国 | 宁夏医科大学总医院院长卜阳：以DIP精细化管理撬动创新药高质量可及",
@@ -29,6 +433,36 @@
   "source_tier": 1,
   "title_en": "From Ten-Year Drug Development to AI Acceleration: Is Innovative Drug Valuation Being Reassessed?",
   "summary_en": "The article discusses the potential reassessment of innovative drug valuations in China, contrasting traditional ten-year development cycles with the acceleration provided by artificial intelligence. It explores how AI integration is impacting the biotech sector's efficiency and market perception.",
+  "companies": []
+ },
+ {
+  "id": "9a56017c7b81e2b3",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OVk5XYWFUbHlQYkstRnNzSE10LWhicTFTb2QyYzVZTFZvbmVMU0NBZ05uQzNydlZaYTJ0U3NyQmkwdDJwMklQYVJUZWdoY0N6ZzFzeEw5SE1qcWg4ZnpZSQ?oc=5",
+  "title_cn": "农业大模型何以密集发布",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "Why Agricultural Large Models Are Being Released Intensively",
+  "summary_en": "The article discusses the recent surge in the release of large language models specifically tailored for the agricultural sector in China. It examines the drivers behind this trend, including technological advancements and policy support, though it does not provide specific data on individual companies or technical specifications.",
+  "companies": []
+ },
+ {
+  "id": "5f0fa81898fa3041",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSXduZ2lYZElxNThNY05YY1VCdnBsUk1LdWYxSTVHSmZ5U19yYUtxSGhnZnZ2YXRnOVFEeHJNMFFLU05qSDV0dEtXa25hbG9xdkUycWViUHZ3QUZVNmpIVw?oc=5",
+  "title_cn": "航展观察丨火箭回收、卫星入轨后，商业航天要算两笔账",
+  "date": "2026-12-08",
+  "sector": "Space",
+  "news_type": "Corporate",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "Airshow Analysis: Commercial Space Must Calculate Two Key Accounts After Rocket Recovery and Satellite Orbiting",
+  "summary_en": "An analysis piece from the airshow discusses the economic and operational challenges facing China's commercial space sector following achievements in rocket recovery and satellite deployment. The article highlights that beyond technical milestones, companies must address financial sustainability and cost management to ensure long-term viability in the industry.",
   "companies": []
  },
  {
@@ -117,6 +551,103 @@
   ]
  },
  {
+  "id": "9834abf6543dfb35",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nRDY2LURoU1M3aEI3TnJuYXJhR0ZER1JCWHMyRV9oMnFpSXdaMlpLR3ZGelFEc2lNSl9BbW1sdXBlMWtZNU9iMVJfVjV2aEZqUWh3?oc=5",
+  "title_cn": "高德宣布iPhone Duo分屏导航正式上线",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Amap Launches iPhone Duo Split-Screen Navigation",
+  "summary_en": "Amap (Gaode) announced the official launch of a split-screen navigation feature for iPhones, allowing users to view lane guidance on one side and traffic conditions on the other. This is described as the first such implementation globally. The update enhances the user experience for drivers using Amap's navigation services on iOS devices.",
+  "companies": [
+   "Amap"
+  ]
+ },
+ {
+  "id": "4dad4b50e65b3936",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfdS1DYkhyY19Kc3VteWE3ZkUwaUxjMXBFekJEY1BNdldUdXdnbGV3TzdvNEpfN2xxYVVJSHE3SUF1TmVSQTRQT2lfNjBSeVRfUkVn?oc=5",
+  "title_cn": "“浪潮系”退出山东未来时空，南方数码全资控股",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Inspur Group Exits Shandong Future Space-Time; Nanfang Digital Acquires Full Control",
+  "summary_en": "Nanfang Digital has acquired full ownership of Shandong Future Space-Time, effectively ending the involvement of the Inspur group. The transaction marks a corporate restructuring within the geospatial information sector in Shandong province.",
+  "companies": [
+   "Nanfang Digital",
+   "Inspur"
+  ]
+ },
+ {
+  "id": "dbf363f0776ac90b",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcjd6UVFsNVRMTnNJZWUzaXpwNFJkQkxHMnphSmlDaG5lUGJSb3BkZjkydWszLWZwRVZXRlVRZktWSlJlQlRPU1ctOFQ4ckFzOUhF?oc=5",
+  "title_cn": "KV缓存成本大砍99%！Minimax开源MFlashKV 国产SSD成关键角色",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Minimax Open-Sources MFlashKV, Cutting KV Cache Costs by 99% with Domestic SSDs",
+  "summary_en": "Minimax has open-sourced MFlashKV, a system that reduces key-value (KV) cache storage costs by 99%. The technology leverages domestic solid-state drives (SSDs) to optimize memory usage for large language model inference. This release highlights the integration of local hardware components in AI infrastructure optimization.",
+  "companies": [
+   "Minimax"
+  ]
+ },
+ {
+  "id": "b6e4b17527437e62",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1R3RubnhTdjVYdmQ1Rzd4cW44UU55VndHQWxsZjVfWDlyallnMmtUT3hmMFF5MEFuNHI2V0U3UFFuT285ckVWODR5OG9sRUVLYlJn?oc=5",
+  "title_cn": "国产头部eVTOL齐聚珠海航展，赛道进入适航取证与商业化落地决胜阶段",
+  "date": "2026-12-08",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Leading Domestic eVTOLs Gather at Zhuhai Airshow as Track Enters Critical Phase of Airworthiness Certification and Commercialization",
+  "summary_en": "Major Chinese electric vertical takeoff and landing (eVTOL) manufacturers showcased their aircraft at the Zhuhai Airshow. The event highlights that the domestic eVTOL sector has entered a decisive phase focused on obtaining airworthiness certification and achieving commercial deployment.",
+  "companies": []
+ },
+ {
+  "id": "7d3dba5156006c97",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aOTNyREg1bk9BSWtkLWQ1UUVWMjIycUJuOUVXaGNNOG5LZUVBYzVJRHZwaEx3LUFIdUVfZUlNZ2FGQ2pxMkpkZXg4UnZMQW5HQkpr?oc=5",
+  "title_cn": "《大兴区关于支持商业航天产业创新发展的若干措施（征求意见稿）》公开征求意见",
+  "date": "2026-12-08",
+  "sector": "Space",
+  "news_type": "Policy",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Daxing District Opens Consultation on Measures to Support Commercial Aerospace Innovation",
+  "summary_en": "Beijing's Daxing District has published a draft set of measures seeking public comment to support the innovation and development of its commercial aerospace industry. The document outlines policy initiatives aimed at fostering growth in the local space sector, though specific details of the incentives are not provided in the source text.",
+  "companies": []
+ },
+ {
+  "id": "57c2574ff39c0b05",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5haENJSkFUb0Q2VUNHTlhUQU9QSm1nM2Q2b1VTaWRuZ3hOTU5TQWItNUdpa2J0YmdqaFlMUzVDSG5YcjBLdkM3WjBCV1dWNk0zQXZNa1YzZG5fZFRDQkVYLWczcG9GUURLZEQxQjhsZjJERzBlOU5ZdVBfOWxhQQ?oc=5",
+  "title_cn": "水利部办公厅、国家数据局综合司关于发布数字孪生水利体系建设应用场景清单的通知",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Policy",
+  "source_domain": "gov.cn",
+  "source_cn": "中国政府网",
+  "source_en": "State Council",
+  "source_tier": 0,
+  "title_en": "Ministry of Water Resources and National Data Administration Release List of Application Scenarios for Digital Twin Water Conservancy System",
+  "summary_en": "The Ministry of Water Resources and the National Data Administration jointly issued a notice releasing a list of application scenarios for the construction of a digital twin water conservancy system. This policy document outlines specific use cases to guide the integration of data and digital technologies into water management infrastructure.",
+  "companies": []
+ },
+ {
   "id": "a176a81620ad46e3",
   "url": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
   "title_cn": "为何中国淡化AI破解加密能力的即时威胁",
@@ -168,6 +699,55 @@
   ]
  },
  {
+  "id": "04cd17a1ed875d8c",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UejNEV2R3bWNiM212UkRad2MxUldBNkRvYmJkS0JCeVltOUNRRkVRclo0MFRlWmVna0pFZTM5R2VlMjhXM0gtalhvQ0doREFhdkU2RQ?oc=5",
+  "title_cn": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Alibaba's First Joint Video AI Model HappyWan Achieves Near-SOTA Performance; LibTV Co-Launched",
+  "summary_en": "Alibaba released its first joint video AI model, named HappyWan. The model has been tested to achieve near state-of-the-art (SOTA) performance in video generation tasks. Additionally, a product or service called LibTV was co-launched alongside the model.",
+  "companies": [
+   "Alibaba"
+  ]
+ },
+ {
+  "id": "fa8d9fa7b16144fb",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91TENwRk5hMEZCeVFpdzA2dEtmRnZEX28tUkhSSkVjdzJ6YTdrWDhobW5ZZjFFSXIwRDJZbkRYNnRSZ0UyNE1sR1NoOVhwNjJ0a0NhZg?oc=5",
+  "title_cn": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+  "date": "2026-12-08",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "OmAI Releases VLX-Decide Decision Model for Physical AI, Building a Complete On-Device General Brain Foundation",
+  "summary_en": "OmAI officially launched the VLX-Decide decision model designed for physical AI. The company aims to establish a comprehensive on-device general-purpose brain foundation, targeting applications in embodied intelligence and autonomous systems.",
+  "companies": [
+   "OmAI"
+  ]
+ },
+ {
+  "id": "3cba8aa2fd10aa2a",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zWmdZVHVJY0pSR05PNzRxZU9VNlhHb2tGSkJMaUVKc3JhdmdmY3RKWThYU1lSWEJ4eGoxZ1BtdThOVEtOaU5UVmc3ZGo5ZzVERVUyaA?oc=5",
+  "title_cn": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+  "date": "2026-12-08",
+  "sector": "Semiconductors",
+  "news_type": "Breakthrough",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Chip-Level Post-Quantum Security Base: Domestic Company Implements Underlying Firmware",
+  "summary_en": "A domestic company has successfully implemented underlying firmware for a chip-level post-quantum security base. This development aligns with calls from major technology firms to upgrade cryptographic standards against quantum computing threats, establishing a foundational layer for quantum-resistant security.",
+  "companies": []
+ },
+ {
   "id": "3336e500a94e1471",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcm1td2hrNEF0VGN5bk1jVkktalFxQ0ZJLWswa3pPTGdGdG52bmZ1aE5zSmJJYkxsemZidjJYeVZCYWpGUHVDX1lHVlhiUFNseVo5dmUyQi1UZWVqS0pyV3I2YXd5NXFIOC0xVzh2TzhfTTR0ODlLR2pVNzRqeUVkeg?oc=5",
   "title_cn": "中国医药2027年展望：创新与出海仍是主旋律，看好行业估值修复",
@@ -202,6 +782,21 @@
   ]
  },
  {
+  "id": "109c7790b19646ce",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MalVOSWdZZ0tlWmVUeS1UbGs2a1BYQU9YTHF3Z0lUSzRKc3hETlJrV1psdGM2eDFVc244ckxzWDZqR29JWTdGTkh0MlpKd3AtM2k5Vk1VTG13RVFrOGdLckZWWGpUc0YzZFBPdVZqU3FGY2VYbE9QT2xSNXBGZw?oc=5",
+  "title_cn": "近3亿元！又一家核药公司宣布最新融资",
+  "date": "2026-12-08",
+  "sector": "Biotech",
+  "news_type": "Capital",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Near 300 Million RMB: Another Nuclear Medicine Company Announces Latest Financing",
+  "summary_en": "A nuclear medicine company in China has secured approximately 300 million RMB in new financing. The specific investor details and the exact name of the recipient company are not provided in the source text.",
+  "companies": []
+ },
+ {
   "id": "1c996984f43bd9f9",
   "url": "https://pandaily.com/ant-digital-lingdt-decision-fast-1-0",
   "title_cn": "蚂蚁数科开源LingDT-Decision-Fast-1.0决策模型",
@@ -233,6 +828,41 @@
   "summary_en": "Alibaba formally launched the HappyWan AI video model on December 8. The model supports native videos up to 45 seconds long and utilizes 70 multimodal references. It is available via an API priced at 0.3 yuan per second and is integrated into Qwen platforms.",
   "companies": [
    "Alibaba"
+  ]
+ },
+ {
+  "id": "bce4a0b10347a92c",
+  "url": "https://pandaily.com/huawei-atlas-150-minimax-h3-t2va-benchmark",
+  "title_cn": "华为Atlas 150卡生成MiniMax-H3视频速度超越实时播放",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Breakthrough",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Huawei Atlas 150 Cards Generate MiniMax-H3 Video Faster Than Playback",
+  "summary_en": "Huawei Computing reported that eight Atlas 150 cards (based on Ascend 950PR) generated MiniMax-H3 T2VA video clips in 4.379 seconds for 5-second and 13.859 seconds for 15-second durations. These generation times are under the playback speed of the clips, achieved using vLLM-Omni and MindIE-SD software stacks.",
+  "companies": [
+   "Huawei",
+   "MiniMax"
+  ]
+ },
+ {
+  "id": "f9aa0e900d2daea0",
+  "url": "https://pandaily.com/dreamina-desktop-client-professional-video-creators",
+  "title_cn": "即梦推出面向专业视频创作者的桌面客户端",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Jimeng Launches Desktop Client for Professional Video Creators",
+  "summary_en": "Jimeng launched a Windows and macOS desktop client targeting professional video creators. The software integrates with Feishu, Baidu Netdisk, ComfyUI, and Blender, offering local file import and automatic archiving capabilities.",
+  "companies": [
+   "Jimeng"
   ]
  },
  {
@@ -285,6 +915,23 @@
   ]
  },
  {
+  "id": "c563c1c19ad9c856",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZM0pmZXpGZU5pcXdEOFN0amxZVUFDSFdIUDlGSkF3RThSOFJESVNKdG04cGlZMWpNdlpTWnhxMU42ekJWaWFubV9GczRDaGc2ZF93?oc=5",
+  "title_cn": "Same Sky®推出防破坏开关产品线",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "Same Sky Launches Anti-Tamper Switch Product Line",
+  "summary_en": "Same Sky has launched a new product line of anti-tamper switches. The announcement, reported by EE Times China on December 8, 2026, details the introduction of these components but provides no specific technical specifications, pricing, or target applications in the source text.",
+  "companies": [
+   "Same Sky"
+  ]
+ },
+ {
   "id": "d4fca8e3a760994c",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OU2JySWtCVkgxbWlCNmc1VjhUeFl0dzF1NU1QUjNGWW54STVNWEJuY2FCX0wtNVNpN3daZWVtakdUU241ZHJLag?oc=5",
   "title_cn": "特斯拉中国区原总经理孔艳双正式执掌小米汽车零售运营",
@@ -300,6 +947,195 @@
   "companies": [
    "Tesla",
    "Xiaomi"
+  ]
+ },
+ {
+  "id": "91fa47d593c37093",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zYXZueUlzOXh2YWI3TmtnbTlmeEdrSC04bzBGUkt1UjdvX2dUaktnVlZSZ2dDa0FubjhWdnVFZHNZTUp1SlZtcA?oc=5",
+  "title_cn": "KimiCode桌面版上线内置浏览器 可实时围观并接管Agent操作",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "KimiCode Desktop Launches with Built-in Browser for Real-time Agent Monitoring and Control",
+  "summary_en": "Moonshot AI has released the desktop version of KimiCode, integrating a built-in browser that allows users to observe and take over control of AI agent operations in real time. This update enhances transparency and user oversight of automated tasks.",
+  "companies": [
+   "Moonshot AI"
+  ]
+ },
+ {
+  "id": "b5c5e250a8208ee0",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Sa1NZR0ZFUS1hLWNXaVRsU0Y5TktpSGlDWl9tVThHdGJNREhxMzFNNWkzV0hGNE5KcFJ5UXhvNHZsZF9GRTJZaQ?oc=5",
+  "title_cn": "2027款岚图泰山上市 42.99万配华为智驾与三腔空悬",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "2027 Voyah Taishan Launched with Huawei Smart Driving and Triple-Chamber Air Suspension",
+  "summary_en": "Dongfeng's Voyah brand launched the 2027 Voyah Taishan SUV, priced at 429,900 RMB. The vehicle features Huawei's intelligent driving system and a triple-chamber air suspension setup. This release highlights continued collaboration between Chinese automakers and tech firms for advanced driver assistance systems.",
+  "companies": [
+   "Dongfeng Motor",
+   "Huawei",
+   "Voyah"
+  ]
+ },
+ {
+  "id": "5cbcf75bcb5ed31a",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GOWtGanJhN2F5U1pEcjd0Z28yenB6NHNXZ1lhUzZKanRqZFBOdDMwb0M2MUtJZ3I2REhaRU00OFFuTFlHY2Z5Yw?oc=5",
+  "title_cn": "鸿蒙智行11月上险量3.7万台 问界独占过半",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "HarmonyOS Intelligent Driving November Insurance Registrations Hit 37,000 Units, AITO Takes Majority",
+  "summary_en": "In November 2026, HarmonyOS Intelligent Driving (HIMA) recorded 37,000 vehicle insurance registrations in China. The AITO brand captured over half of this volume. This data reflects sales performance for the joint venture involving Huawei and automotive partners.",
+  "companies": [
+   "Huawei",
+   "AITO"
+  ]
+ },
+ {
+  "id": "9fd80a2c25b724d4",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EZG83djJtUi1JOS1iRXdwalM1TkY5UDF2M1M4ekZVdDk1WUVUbGZuMU5qcDNYdU5FMXdnTVAybzVfSDRYTWJSRg?oc=5",
+  "title_cn": "崔东树：特斯拉FSD入华将产生鲶鱼效应 智驾竞争转向真实体验",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Cui Dongshu: Tesla FSD Entry into China to Create Catfish Effect, Shifting Smart Driving Competition to Real Experience",
+  "summary_en": "Cui Dongshu predicts that the entry of Tesla's Full Self-Driving (FSD) system into the Chinese market will generate a 'catfish effect', intensifying competition in intelligent driving. The article suggests this move will shift the competitive focus towards real-world user experience rather than just technological claims.",
+  "companies": [
+   "Tesla"
+  ]
+ },
+ {
+  "id": "65cd50b2af52ace7",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MNklvTDJDNExIRzVuYmRLV3EzcmY2cV82cU53LUkwWEFDNHlTWUNXU2NQMHhPNzRxVERtQ2dqY1dGVVlEVDJSMg?oc=5",
+  "title_cn": "理想明确L2阶段高阶智驾不收费，多家车企收费策略现分歧",
+  "date": "2026-12-08",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Li Auto Confirms No Charge for L2-Stage High-Level ADAS, Divergence in Pricing Strategies Among Automakers",
+  "summary_en": "Li Auto has confirmed it will not charge customers for high-level advanced driver assistance systems (ADAS) at the L2 stage. This decision highlights a growing divergence in pricing strategies among Chinese automakers regarding autonomous driving features.",
+  "companies": [
+   "Li Auto"
+  ]
+ },
+ {
+  "id": "820ae118a95f4953",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yTEVOTk5tRjN6eVJpY3R3d2pJdmIwcWpkcXRVdTNkRVM4ODE1ZWlJZFRqUFVpcDhVeWdJQjZvcjhsSmxuVEp2RA?oc=5",
+  "title_cn": "合资品牌暴跌40% 自主品牌份额冲上74%",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Joint Venture Brands Drop 40%, Independent Brands Share Hits 74%",
+  "summary_en": "Chinese independent automakers have increased their market share to 74%, while joint venture brands experienced a significant decline of 40%. This shift reflects the growing dominance of domestic EV and auto manufacturers in the Chinese automotive market.",
+  "companies": []
+ },
+ {
+  "id": "62b14e6ecb80d222",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNWk16dTlrSF9mOGo0d3RrOFY3QlpvS3NqUDVuNk1scFRES2ZXLXZSYl9BU24wZEYtZE1jY2JwV1RlRjdUUWZmQQ?oc=5",
+  "title_cn": "比亚迪百万员工全员缴纳五险一金 2025年社保费超200亿元",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "BYD Pays Social Insurance for All Million Employees, Costs Exceed 20 Billion Yuan in 2025",
+  "summary_en": "BYD reports that all one million employees are covered by the mandatory 'five insurances and one fund' social security system. The company's total social security expenses exceeded 20 billion yuan in 2025. This highlights significant operational compliance and labor cost structures within the EV manufacturer.",
+  "companies": [
+   "BYD"
+  ]
+ },
+ {
+  "id": "d052488e9a2497e0",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TFFsS1VDc0RYaVNDNEtOWDVEdFhSVDdZYlhsVzlhNUJxLXNDM1VPS1VLS1dzM1A4Mjktc1pWSktpak9ma2FQdw?oc=5",
+  "title_cn": "小鹏11月交付破6万创新高，MONA系列成销量顶梁柱",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "XPeng November Deliveries Break 60,000 to Set New Record, MONA Series Drives Sales",
+  "summary_en": "XPeng delivered over 60,000 vehicles in November 2026, setting a new company record. The MONA series was identified as the primary driver of this sales volume.",
+  "companies": [
+   "XPeng"
+  ]
+ },
+ {
+  "id": "65d1749151a11c0f",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PMVZQbEtFTG5uLWNVSXZGMVQ3My1DbVVMODNJNFNxLWo5RnFiYlhSaFdGWUVBbzBmT1lfWVFGU2d3WDhDTy13dg?oc=5",
+  "title_cn": "奔驰专利让电动车排气管喷出模拟火焰 车外也能看",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Mercedes-Benz Patent for Simulated Flame Exhaust in Electric Vehicles",
+  "summary_en": "Mercedes-Benz has filed a patent for an electric vehicle feature that projects simulated flames from the exhaust area. The design allows the effect to be visible from outside the car, likely serving as a stylistic or auditory-visual feedback element rather than a functional emission component.",
+  "companies": [
+   "Mercedes-Benz"
+  ]
+ },
+ {
+  "id": "958ee626aa17fa96",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5INGxuVGcwZG5oS1c1a25GZVVaVFJjMlk3ZWtzd2Z1VmtuSHFFN2cxTU85NTdDdUlKLWJtOC1uWFJpMUxUVzhtaA?oc=5",
+  "title_cn": "极氪全球累计交付破100万辆 今年前11月已超全年目标",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Zeekr Global Cumulative Deliveries Exceed 1 Million Units, Surpassing Annual Target in First 11 Months",
+  "summary_en": "Zeekr has achieved a global cumulative delivery milestone of over 1 million units. In the first 11 months of the year, deliveries have already exceeded the company's annual target. This performance highlights strong market demand for Zeekr's electric vehicles.",
+  "companies": [
+   "Zeekr"
+  ]
+ },
+ {
+  "id": "fbb3105c4697e6ec",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14RUQwUDRhX01EbGlwZFVPQ1BwUEZZOG1DQ2JhSjVSc1MxQk5nS2tIMEFjNmtFMmFQbmFCU1IxUWM5eDBkd09Rdg?oc=5",
+  "title_cn": "鸿蒙智行11月上险量37048台 问界M9夺冠",
+  "date": "2026-12-08",
+  "sector": "Green Tech",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "HIMA November Insurance Registrations Reach 37,048 Units, AITO M9 Takes Top Spot",
+  "summary_en": "HIMA (Harmony Intelligent Mobility Alliance) recorded 37,048 insurance registrations in November 2026. The AITO M9 was the best-selling model within the group during this period.",
+  "companies": [
+   "HIMA",
+   "AITO"
   ]
  },
  {
@@ -372,6 +1208,41 @@
   ]
  },
  {
+  "id": "f92c5e6e5355d7a5",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aYWZidkJhQW1xMVpmOFRDbndEUktoekJZN1FSZjgzZVF0OTNndG1iVzlVemNhY0lOSzhCYlpnU3REUjVyQzM4SDFDSmNiZW9S?oc=5",
+  "title_cn": "“学用一体 开箱即得”，软通动力携手中国移动咪咕数媒推出AI学习办公本",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "iSoftStone and China Mobile Migu Launch AI Learning and Office Device",
+  "summary_en": "iSoftStone partnered with China Mobile's Migu Digital Media to launch an AI learning and office device. The product combines hardware and software for integrated learning and office tasks, emphasizing a ready-to-use experience. No specific technical specifications or pricing were provided in the source text.",
+  "companies": [
+   "iSoftStone",
+   "China Mobile"
+  ]
+ },
+ {
+  "id": "206f31f03bb9c688",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZUkJEejl3bFVjakVqZjFtUndLUTFrNGdQTTBaMUtMcGhxTGljZFR4WmRIbmh0d1AzZWt5MjdrSFZTaUxUUndSTGowdkhWRURj?oc=5",
+  "title_cn": "AI新时代 共建新生态丨2026昇腾开源软件大会将于12月12日在北京召开",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "2026 Ascend Open Source Software Conference to be Held in Beijing on December 12",
+  "summary_en": "Huawei's 2026 Ascend Open Source Software Conference will take place in Beijing on December 12. The event focuses on the Ascend ecosystem and open-source software development within the AI sector.",
+  "companies": [
+   "Huawei"
+  ]
+ },
+ {
   "id": "86023caff9be3edc",
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoeEFfN0JlZVp2dlFxeVQ5eTRUaW5heWVJLUFEMy1KZHlLQ1JYNW1DT3N0Y0dGdWUwYlQ5UlIxMERNTXNnVFpBZ1hzVi1PRFExQzF6RV8yRQ?oc=5",
   "title_cn": "2026年10月份全国新能源乘用车市场深度分析报告",
@@ -401,6 +1272,56 @@
   "source_tier": 2,
   "title_en": "Chinese and South Korean Operators Pursue Sovereign AI: Dismantling Silos, Building AIDCs, Competing for Token Economy",
   "summary_en": "Chinese and South Korean telecom operators are accelerating their shift toward sovereign AI initiatives. The strategy involves dismantling internal organizational barriers to improve efficiency, constructing dedicated Artificial Intelligence Data Centers (AIDCs), and developing token-based economic models to support AI infrastructure and services.",
+  "companies": []
+ },
+ {
+  "id": "8d94a5f454651930",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zT0ZaSW5Rc3Bwc0ZqWXJWNE1rNmxzRGdLeU1Qb3hrRE5iTktRdWFHd2h2M0M2YXJQN2x5d1RsdkJlcFNwVlhIQnhfcU9HUVJoaEVjdjNTa2NxOGM?oc=5",
+  "title_cn": "分析师：华为在RAN领域韧性突出，过去四年海外收入份额持续提升",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Analyst: Huawei Shows Resilience in RAN, Overseas Revenue Share Rises for Four Years",
+  "summary_en": "Analysts report that Huawei has demonstrated strong resilience in the Radio Access Network (RAN) sector. Over the past four years, Huawei's revenue share in overseas markets has continued to increase, indicating sustained competitive performance in international telecommunications infrastructure.",
+  "companies": [
+   "Huawei"
+  ]
+ },
+ {
+  "id": "84d067b8ba077f06",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43aXZPX2w2cFg5aW05MGNVY3FpMV96RkFrZ3h3QmRLS20xZ3dySWdVcHNQcXY1eEFIZTJDbHFJVU5JRlBVR2hvOUs4c1U0eWVHdGc?oc=5",
+  "title_cn": "Counterpoint：Q3联发科、高通芯片组出货量同比下滑30%",
+  "date": "2026-12-08",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Counterpoint: MediaTek, Qualcomm Chipset Shipments Down 30% YoY in Q3",
+  "summary_en": "According to Counterpoint Research, chipset shipments from MediaTek and Qualcomm declined by 30% year-over-year in the third quarter. The report highlights a significant contraction in the mobile processor market for these two major suppliers.",
+  "companies": [
+   "MediaTek",
+   "Qualcomm"
+  ]
+ },
+ {
+  "id": "c8605fd88b8497b4",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hOS1oTnhzdXN6ZVYxR2FOcWplUi1ZOHJJNmdnRlBhRTloWmhsZmJXZTAxWFE1RDY5b05rbVBrdERURXpJOUVjRVh4Q3pmWTR4dTFtcUZMWWI4RGM?oc=5",
+  "title_cn": "汇聚产学研用力量，共筑新一代计算标准与生态第二届新一代计算产业大会将于12月9日在京召开",
+  "date": "2026-12-08",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Second Next-Generation Computing Industry Conference to be Held in Beijing on Dec 9",
+  "summary_en": "The Second Next-Generation Computing Industry Conference will take place in Beijing on December 9. The event aims to unite industry, academia, research, and application sectors to build new computing standards and ecosystems. No specific technical milestones, products, or corporate details were provided in the source text.",
   "companies": []
  },
  {
@@ -437,6 +1358,38 @@
   "companies": []
  },
  {
+  "id": "a799c900165cc865",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EUk5VUW41TzhaTThmVG4yQTBCb1ZWTzVva1RPeldVQzluSG9BU0pJNEFFMk1qWG9peTJja0t4WUFxTUcyZTlmZ280R0JYWDN3?oc=5",
+  "title_cn": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+  "date": "2026-12-08",
+  "sector": "Robotics",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Huazhong University-affiliated flexible tactile company raises hundreds of millions; automotive-grade electronic skin ships millions of units",
+  "summary_en": "A startup affiliated with Huazhong University of Science and Technology, specializing in flexible tactile sensors (electronic skin), has raised hundreds of millions of yuan. The company reports shipping millions of units of its automotive-grade electronic skin products.",
+  "companies": []
+ },
+ {
+  "id": "98e7e1aaa2cf35b1",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHdEhtdFgwZ1dXb0dIaHpITGM3VDVsYWJJcTdXbEZwMjEzbjlIcUMyRkI1SUdKN09nMWZFU1g1eTJxVERKX2lxMXhuRWtiY210dEw4NExGb2ZTZnlLUDFGRQ?oc=5",
+  "title_cn": "Meda Biotech完成超8000万元A2轮融资",
+  "date": "2026-12-08",
+  "sector": "Biotech",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Meda Biotech Completes Series A2 Financing of Over 80 Million Yuan",
+  "summary_en": "Meda Biotech has closed a Series A2 financing round exceeding 80 million yuan. The source provides no details on investors, valuation, or the company's specific medical focus beyond its name.",
+  "companies": [
+   "Meda Biotech"
+  ]
+ },
+ {
   "id": "8bd092e365747e49",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNl9hX2xodlRwTVBYSE5ueWJjdFdSRmt0aXBfZ1NGWE5PUUpmUW16Z1pVMG9JWkNDOVZPSnc5UWlNUGhHZHZEUERPVERNdXhCRUh4ZFFrb2tlNEdTMTRoSE1BT0RhNXB3OGlrYWU4REQ4T2R2d2tUVUk1TU85MWFIN2JPcFJiOU5zb29OU1BOQQ?oc=5",
   "title_cn": "华尔街投行，唱多中国AI股，6只半导体股获点名",
@@ -450,6 +1403,40 @@
   "title_en": "Wall Street Banks Bullish on Chinese AI Stocks, Highlight Six Semiconductor Names",
   "summary_en": "Wall Street investment banks have issued bullish outlooks for Chinese AI stocks, specifically highlighting six semiconductor companies. The report indicates increased institutional confidence in the sector's performance.",
   "companies": []
+ },
+ {
+  "id": "63431af31f4e7321",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelpoNUdiSVJSUXN6azZxbUUwcUtJb1JUanBOU3JIUlVwbHZ3M1JqbE9RWEczYzUwZDYwVHhVdlpHVlZyaDBlY0g1YlRDemJSaDh6UE9UT1BuSFVvYzF0d3dGZGw1TEpOeDhRM0xPa2dZZDF3QmRHcXRWU0VYOWlJMERZT1ZUak5NYnVfdldwQQ?oc=5",
+  "title_cn": "黄仁勋风暴，正在改写中国AI算力版图",
+  "date": "2026-12-08",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "21jingji.com",
+  "source_cn": "21世纪经济报道",
+  "source_en": "21st Century Business Herald",
+  "source_tier": 1,
+  "title_en": "The Jensen Huang Storm is Reshaping China's AI Compute Landscape",
+  "summary_en": "The article discusses the impact of NVIDIA CEO Jensen Huang on China's artificial intelligence computing infrastructure. It analyzes how NVIDIA's products and policies influence the strategic adjustments and market dynamics within China's domestic AI chip sector, highlighting shifts in compute power distribution.",
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "18784a64d8d4f1ee",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDd0VjM5Rl8xc1BZNE0zSThwa0ZQTnhRMVE3RWdMby1CTVBYRnFoRlgwR2xMMi1PR0FaLTEwcU1IUmJlNmkwYjM0bzhJVVNBZ0xYMlFFWEw0ejl4NkVfNWtBWFZhRnFzTm1tYVBsSFZZMWFrSzg1WDVMME1uRlkzYXlMQ1ZsYXdhOWgtdzY0UQ?oc=5",
+  "title_cn": "21万违规收费、冒名签字！新药试验为何成了“夺命试验”？",
+  "date": "2026-12-08",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "21jingji.com",
+  "source_cn": "21世纪经济报道",
+  "source_en": "21st Century Business Herald",
+  "source_tier": 1,
+  "title_en": "210,000 Cases of Illegal Fees and Forgery: Why New Drug Trials Became 'Deadly Experiments'?",
+  "summary_en": "An investigation by the 21st Century Business Herald reveals widespread misconduct in new drug trials, including 210,000 instances of illegal charging and signature forgery. The report highlights systemic failures turning clinical trials into dangerous processes for participants.",
+  "companies": [
+   "21st Century Business Herald"
+  ]
  },
  {
   "id": "560b6ea5f5b76f7d",
@@ -485,6 +1472,21 @@
    "Voyah",
    "Dongfeng Motor"
   ]
+ },
+ {
+  "id": "97aea8b46730d065",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xb2ZITnU1cFZPblNMZ1JUVlhEZ0hwWDlickxKTTh6QzZwZGhESU5FRkpma0lrQVc2aTdhaXliU0hvSzM1eWo5dDdSSkpzdG92Nk15VTVtSm0yR3FkZWxBeQ?oc=5",
+  "title_cn": "当6G遇上物理AI，毫秒定成败！",
+  "date": "2026-12-07",
+  "sector": "Digital Connectivity",
+  "news_type": "Breakthrough",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "When 6G Meets Physical AI: Milliseconds Determine Success",
+  "summary_en": "The article discusses the intersection of 6G networks and physical AI, emphasizing that performance outcomes depend on millisecond-level latency. It highlights the technical challenges and requirements for integrating these technologies to ensure real-time responsiveness in advanced applications.",
+  "companies": []
  },
  {
   "id": "1bb7716ea39d535a",
@@ -620,18 +1622,18 @@
   ]
  },
  {
-  "id": "f06c81498ae3e91d",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdFNiRXJxR2ZVYXA3UTBrYVRxN3lJazVyZlVkcXZBVlJxVXFMQ2VJTEpkbDBkVEo5S3l0YXlYSEE4YXFqa2RMRjRIYy1zaElJaEczMi14XzN4SWJSZHRPZnRlMmY4QWpGMy1MZVRTdG0?oc=5",
+  "id": "cb136a3993593d29",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWVN3TkpxbkFkUzFqMTcwaHBJR2tCbHNWZXBwcVAzMUdJV3poY3g4UGlybTV2OEh4RHVrWVg2S2otUlNOZ3JyeXhNZndkSGlGYUxVVXpybjhUWEtlcXVBSk1WWFdVbjlKU2poMjRYUm03eGdlTVMwb1V0WnMwQQ?oc=5",
   "title_cn": "首个中国特色音乐大模型“咕得国风音乐模型”发布",
   "date": "2026-12-07",
   "sector": "AI",
   "news_type": "Product",
-  "source_domain": "stdaily.com",
-  "source_cn": "中国科技网",
-  "source_en": "Science and Technology Daily",
-  "source_tier": 1,
-  "title_en": "First Chinese-Style Music Large Model 'Gude Guofeng' Released",
-  "summary_en": "The first Chinese-style music large model, named 'Gude Guofeng', has been officially released. This marks a specific application milestone in generative AI for music creation with distinct cultural characteristics.",
+  "source_domain": "gov.cn",
+  "source_cn": "中国政府网",
+  "source_en": "State Council",
+  "source_tier": 0,
+  "title_en": "Launch of 'Gude Guofeng', China's First Characteristic Music Large Model",
+  "summary_en": "The State Council reported the release of 'Gude Guofeng' (Gude National Style Music Model), described as the first large model featuring Chinese characteristics in the music sector. The announcement was issued under the context of an International Science and Technology Innovation Center, marking a specific application of generative AI for cultural content creation.",
   "companies": []
  },
  {
@@ -750,6 +1752,23 @@
   "companies": []
  },
  {
+  "id": "8b5faa481e4c408a",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sbmNsQTAwTU9HS01oVFNvN0s3VzdESTJuSFhhMHI5czhLRnNqX1M5Vks2MXZVNUEtbE1MbHhqcGVBSXZYV2I2Rm50WndtWFdNbVphXw?oc=5",
+  "title_cn": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+  "date": "2026-12-07",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Wu Wen Xin Qiong at 2026 Tengchong Scientists Forum: The Next Step for Compute Infrastructure is Self-Evolution",
+  "summary_en": "Wu Wen Xin Qiong (Unify) presented at the 2026 Tengchong Scientists Forum, discussing the future direction of compute infrastructure. The company highlighted 'self-evolution' as the next stage for AI infrastructure capabilities.",
+  "companies": [
+   "Unify"
+  ]
+ },
+ {
   "id": "2097cb2874ce0395",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UdWQ0b0VIMVVQWEZPdkpsUWJVRUJydHlnYnYyNDFNQVZkaHNCd0g3V2hsN09qc2JKRlFGWlRtcDRlWkwzNzMzaTNEMUdJQnBEWlozR3R6N1htaHktMW5PMUpQNVNqU1NIaFRzNEF0N1NHQkNMN2d3MmQ3dGJKUQ?oc=5",
   "title_cn": "药价下降50%，销售收入反而翻倍！中国医保如何重塑创新药商业逻辑？",
@@ -851,6 +1870,24 @@
   ]
  },
  {
+  "id": "ffd046dc3bbac155",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGp4QWlmLU5HUnJLU3N1RU0tb2lnT2dBTng2M1lDamw5elFuNWF3ZTIxS05RaEhyVW1tVTVKZmtUZXQyNmo0aDNLc3M1Y0xYbzdlSHJfTFhHTFhoOUZ2YUlYdkJhM09peVJiWUVITHNnZWFHZkRmV01USlV1aEVzVQ?oc=5",
+  "title_cn": "东吴医药周报：中国IO双抗领跑全球肿瘤免疫迭代，建议关注康方生物、三生制药",
+  "date": "2026-12-07",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Soochow Weekly: China's IO Bispecifics Lead Global Tumor Immune Iteration, Focus on Akeso and Sino Biopharm",
+  "summary_en": "Soochow Securities published a weekly report analyzing the global tumor immune landscape. The report argues that Chinese companies are leading in Immuno-Oncology (IO) bispecific antibody development. It specifically recommends tracking Akeso (康方生物) and Sino Biopharm (三生制药) as key players in this sector.",
+  "companies": [
+   "Akeso",
+   "Sino Biopharm"
+  ]
+ },
+ {
   "id": "e26848da2f5d7054",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OanltazFzVDhnNVhmQUpWM0dPT1FoQjFyVkdlSUVGTFJ2UU9BMnVLNmgwZHRpN193Qm1GenBKZS14OVZoVnJUZDhkSFpRd1lkVWJrLQ?oc=5",
   "title_cn": "吉利星愿大灯驱动板拆解：主控与功率器件国产化亮眼_视频",
@@ -915,6 +1952,41 @@
   "title_en": "Suppressing Miller Plateau Effect in Automotive MOSFETs: Short-Circuit Tolerance Boundary Assessment and Multi-Scenario Calibration",
   "summary_en": "The article discusses technical methods for suppressing the Miller plateau effect in automotive MOSFETs. It covers the assessment of short-circuit tolerance boundaries and proposes multi-scenario calibration techniques to enhance device reliability and performance under various operating conditions.",
   "companies": []
+ },
+ {
+  "id": "3f9195584747fcd3",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DbHB4SFR0cXFiV1ZoeGF0OGRNVVpsUjJlMlUyVlBiTEhXYUNhelRLbmVHNXlSTXJVb2RlRnNHUzVvdVpYVnJPQ3A2dVNoZHkteEd2Xw?oc=5",
+  "title_cn": "微硬创新PROFIBUS光纤模块，解决长距离传输与电磁干扰难题_视频",
+  "date": "2026-12-07",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "Weiyang Innovation PROFIBUS Fiber Optic Module Solves Long-Distance and EMI Issues",
+  "summary_en": "Weiyang Innovation introduced a PROFIBUS fiber optic module designed to address challenges in long-distance transmission and electromagnetic interference. The product is presented as a solution for industrial communication stability.",
+  "companies": [
+   "Weiyang Innovation"
+  ]
+ },
+ {
+  "id": "1706c971d800c11e",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50UEFpUlZSbGZhTGhvWHhaUm5zTnJPakdDeW13VXl5bHk0OG1YMlhrSVZabkY3LU9fSi05R0x0VHhJUHlpTG92WmZkc0pQZnc3LXZncnhKMA?oc=5",
+  "title_cn": "ABB机器人自动获取海康相机N点标定的物理坐标（1）",
+  "date": "2026-12-07",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "ABB Robot Automatically Obtains Physical Coordinates for Hikvision Camera N-Point Calibration (1)",
+  "summary_en": "The article describes a technical method for automatically obtaining physical coordinates during an N-point calibration process between ABB robots and Hikvision cameras. It focuses on the integration of industrial robotics with machine vision systems to improve calibration accuracy.",
+  "companies": [
+   "ABB",
+   "Hikvision"
+  ]
  },
  {
   "id": "1b239b279bad05cf",
@@ -1016,6 +2088,23 @@
   "companies": [
    "Hugging Face",
    "Wuqitech"
+  ]
+ },
+ {
+  "id": "2981c6aac9378ff8",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odkZoWm1LY21EN0VfcXdRZVJ2aFQwcHdNZHVBX3BXWWZneTJ0U2pjODhnY2d2ak5Rc3EzTklsVEZka05GbXcwaFJZYkp2SGItTFphVHZyaDFOa1d5?oc=5",
+  "title_cn": "摩尔线程完成2万卡全功能GPU交付，智算集群点亮用于大模型训练",
+  "date": "2026-12-07",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "Moore Threads Completes Delivery of 20,000 Full-Function GPUs for Large Model Training",
+  "summary_en": "Moore Threads has completed the delivery of a cluster comprising 20,000 full-function GPUs. The system is operational and utilized for large model training workloads.",
+  "companies": [
+   "Moore Threads"
   ]
  },
  {
@@ -1323,6 +2412,23 @@
   "companies": []
  },
  {
+  "id": "5260b3c34a5ce4c2",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNM2lQN2Uzc2dPckNxWTJMZFRvTlFfM3R6WE40NElKS09XUzhLdW1IYzlvNWlqMTNIQy1aZ3RRb1g5ZmlUR2MzS3dLSmRKS3o1b3c?oc=5",
+  "title_cn": "宝德计算展台直击｜鲲鹏+昇腾+全液冷：拆解宝德计算的云边端算力全栈矩阵",
+  "date": "2026-12-07",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Baode Computing Exhibit: Kunpeng + Ascend + Full Liquid Cooling Deconstructing Cloud-Edge-Device Compute Matrix",
+  "summary_en": "Baode Computing showcased its full-stack computing matrix at an exhibition, integrating Kunpeng and Ascend processors with full liquid cooling technology to support cloud, edge, and device scenarios. The display highlights the company's hardware infrastructure capabilities for AI and general compute workloads.",
+  "companies": [
+   "Baode Computing"
+  ]
+ },
+ {
   "id": "f50b80211ef4ad5f",
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rTDllNmh5OU1YNWY1czlQTndaRW9vM05vMUZaTXYwbHBrMGRPV2FGYnREQmZlU0Q4NlFFM2ZZamNRMUhxU1ItY0tDNFhTRGl4VXNOWkxacEZTWTFRX1E?oc=5",
   "title_cn": "深交所：港股通标的证券名单调整，调出微创医疗等",
@@ -1402,6 +2508,74 @@
   "source_tier": 2,
   "title_en": "Compute Demand Sustains Tight CCL Supply-Demand Balance",
   "summary_en": "Copper-clad laminate (CCL) supply and demand remain tight, driven by sustained growth in compute power requirements. The article suggests this shortage is likely to continue as data center and AI infrastructure expansion keeps pressure on raw material availability.",
+  "companies": []
+ },
+ {
+  "id": "7bc3addef784243e",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VcGhWUzYybktvLTg1VEJ5Q2hPWnlKZ3BCZkR3andkY2U5UXcwRUJCV0NrSWt5VHg4aUFUd3lKRUVPQ1F4LWh3cTlNWndBSm1FbE1j?oc=5",
+  "title_cn": "兆易创新投资芯片企业上市敲钟 瞄准赛道欲与高通抢占市场份额",
+  "date": "2026-12-07",
+  "sector": "Semiconductors",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "GigaDevice Invests in Chip Firm's IPO, Aims to Compete with Qualcomm for Market Share",
+  "summary_en": "GigaDevice (兆易创新) is investing in a chip company that has listed, aiming to capture market share in its target sector and compete with Qualcomm.",
+  "companies": [
+   "GigaDevice",
+   "Qualcomm"
+  ]
+ },
+ {
+  "id": "b33dee33e2b1a456",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Md2QybkphSGYyQUJFVXZUanhoMHF1cVl0c204bUZtaXNEazFwRkcwT2VxZ3NxeTUtV0xTbEFBUTlibGJ5LUt4R2R1elBWQQ?oc=5",
+  "title_cn": "光伏行业下行，龙头做什么：隆基绿能的一年答卷",
+  "date": "2026-12-07",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Longi Green Energy's One-Year Report Amid Solar Industry Downturn",
+  "summary_en": "36Kr analyzes Longi Green Energy's strategic responses and operational performance during a downturn in the photovoltaic sector. The article evaluates how the industry leader is navigating market challenges, though specific financial metrics or technical milestones are not detailed in the provided snippet.",
+  "companies": [
+   "Longi Green Energy"
+  ]
+ },
+ {
+  "id": "9ce2ec1ed5f0390f",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QU2hwUmY0bFMtcUZnYXNJRmZOcmtuNG56b19BYkdmaExkZnhNcnJaVjlDa2tHaHJNM0FxclJULWtkdDZRVjd2ck1FRFlaS3ZCelNR?oc=5",
+  "title_cn": "阿里入局抢生意 与字节跳动Seedance展开市场争夺战",
+  "date": "2026-12-07",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Alibaba Enters Market to Compete with ByteDance's Seedance",
+  "summary_en": "Alibaba has entered the market to compete directly with ByteDance's Seedance product. The move indicates a strategic expansion by Alibaba into the specific segment dominated by ByteDance, initiating a market rivalry between the two tech giants.",
+  "companies": [
+   "Alibaba",
+   "ByteDance"
+  ]
+ },
+ {
+  "id": "0280c139ae4ebc75",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vd0lndmY5SUN1VEFoT1ZCV0stYkF0cVV1bk4zRmRra1pUSnRwVmU0TlV4czNwRGhqTm5mSWRFaldtYmZneFVrWU5qa01yd3FJN0dF?oc=5",
+  "title_cn": "36氪项目新势榜第29期：聚焦多智能体协作与智慧救援 10大项目解锁AI应用新场景",
+  "date": "2026-12-07",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "36Kr Project Trend List Issue 29: Focus on Multi-Agent Collaboration and Smart Rescue, 10 Projects Unlock New AI Application Scenarios",
+  "summary_en": "36Kr published its 29th Project Trend List, highlighting ten projects focused on multi-agent collaboration and smart rescue applications. The list showcases emerging AI use cases in these sectors but does not provide specific details on company names, funding figures, or technical specifications within the provided text.",
   "companies": []
  },
  {
@@ -1837,6 +3011,59 @@
   ]
  },
  {
+  "id": "41a0565cf65a95d8",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNktEWS1KN2RkMFg0NVpOR3pfSEN6RHk4NlFsMHpYZ1hDT3JyS2djUFhlcmE5WEpwSlc5ek04WUpqejdxakFGYy1RZ25TUQ?oc=5",
+  "title_cn": "阿里腾讯字节卷“声音”，谁真做成生意了？",
+  "date": "2026-12-06",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Alibaba, Tencent, ByteDance Compete in Voice Tech: Who Made a Business of It?",
+  "summary_en": "An analysis by 36Kr examines the competitive landscape among Alibaba, Tencent, and ByteDance regarding voice technology initiatives. The article investigates whether these major tech firms have successfully monetized their voice-related products or if the efforts remain unprofitable experiments.",
+  "companies": [
+   "Alibaba",
+   "Tencent",
+   "ByteDance"
+  ]
+ },
+ {
+  "id": "a111215f94c34cf2",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BaC0tcmhQUWlzMF93UnFpSjhCY2l2Y1NuOHBmYVF5MlpkY1l4alFNa0RtVUNjU2VmSVJmQWU4YWZuR2JTN0hvWE1TbXYydw?oc=5",
+  "title_cn": "「开物纪」完成近 1 亿美元 Pre-A 轮融资， 以 AI 重构材料创新产业链",
+  "date": "2026-12-06",
+  "sector": "AI",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Kaiwuji Raises Nearly $100 Million in Pre-A Round to Reconstruct Material Innovation Chain with AI",
+  "summary_en": "Kaiwuji completed a Pre-A funding round of nearly $100 million. The company aims to reconstruct the material innovation industry chain using artificial intelligence.",
+  "companies": [
+   "Kaiwuji"
+  ]
+ },
+ {
+  "id": "47a47ce1ae842798",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UMXE3X0dvcW9xS21Sc0Nna3VxNy1aLXdTMzNzR1g4MEhpcWJUVE90MlhOd2g0TE9lRWZ0Z29pUTljOXE3OUZON2kwTkZKZw?oc=5",
+  "title_cn": "豆包死磕“10万亿”",
+  "date": "2026-12-06",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Doubao Targets '10 Trillion' Goal",
+  "summary_en": "ByteDance's AI assistant Doubao is pursuing an unspecified target referred to as \"10 trillion\" in a December 2026 report. The article title suggests strategic ambition, but the provided text lacks details on whether this refers to revenue, user base, or compute capacity. No specific metrics, actions, or corporate developments are detailed.",
+  "companies": [
+   "ByteDance"
+  ]
+ },
+ {
   "id": "3a57e5762ebac2d0",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNi1TUThFaUZiTU5uZHBiVEZtS3NtdklsOFFzU1FGUVhjOWtMdzJ2dkhFd3NYaDBuTWczcE1VT0tQVndGR0xuakQ4NGtCREtiLWd5MUF2QXI0U2ZDc0hSUWtGdmdHTjJWVlBPM2tCSmVJUzZhX3BvalR0N2ppbnRJeWd1dWk3eTdGWnhHVFh2UQ?oc=5",
   "title_cn": "视觉中国张宗堂：版权保护支撑AI数据供给",
@@ -1851,6 +3078,24 @@
   "summary_en": "Zhang Zongtang of Visual China Group stated that copyright protection is essential for supporting the supply of data for artificial intelligence. The comment highlights the role of intellectual property rights in enabling the collection and utilization of visual content for AI training.",
   "companies": [
    "Visual China Group"
+  ]
+ },
+ {
+  "id": "d62565b1b580e0a1",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1lGZE5QdkRPejhlS2U1bm9QejUxNDVwdUE3QnNaSG13LWZCQ3pmbVdTMENwMFhlY3dnM2c1RmItQlVnMm1JV19WQW9IcDJzRm9zTnBRREwxb2tVRTBTSGhNSHFpeVNIY2Y3VTBxTUdfZGV5b1BVN2MwY1BzYTV0WERLX3czSXpkTjg3cEVLRQ?oc=5",
+  "title_cn": "存储芯片“就是超级周期，没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营",
+  "date": "2026-12-06",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "21jingji.com",
+  "source_cn": "21世纪经济报道",
+  "source_en": "21st Century Business Herald",
+  "source_tier": 1,
+  "title_en": "Storage chip 'super cycle, no bubble': CXMT and YMTC有望 enter top tier",
+  "summary_en": "Xie Zhifeng stated that the memory chip market is in a super cycle without bubbles. He expressed optimism that Chinese manufacturers Changxin Memory Technologies (CXMT) and Yangtze Memory Technologies (YMTC) are expected to join the global first-tier ranks in the future.",
+  "companies": [
+   "CXMT",
+   "YMTC"
   ]
  },
  {
