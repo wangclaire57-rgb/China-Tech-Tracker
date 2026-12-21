@@ -1,5 +1,150 @@
 [
  {
+  "id": "a2c17359ed52fd90",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHl3QWt2amhfZFFQX25tcVoxUGhIVXh4UTQzbjZMQVZNXzdMcEdCODN4S25vbzZmWjdvVkE5WXN6Wmk4aDRPRVdxbmV4cnFDLUIya3VlMmFhbEIzZ0FOaVZtZi1MYVBrVm1hZWQxeG1ocWp1OUhWcFZCNDRYS3l2QQ?oc=5",
+  "title_cn": "中国新能源汽车出海巴西 助力中巴合作“加速跑”",
+  "date": "2026-12-21",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "xinhuanet.com",
+  "source_cn": "新华网",
+  "source_en": "Xinhua",
+  "source_tier": 1,
+  "title_en": "Chinese NEVs Export to Brazil, Boosting China-Brazil Cooperation",
+  "summary_en": "Chinese new energy vehicles (NEVs) are being exported to Brazil, contributing to accelerated cooperation between China and Brazil. The article highlights the role of Chinese EVs in strengthening bilateral economic ties.",
+  "companies": []
+ },
+ {
+  "id": "fa0146ababac6309",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vUl9HYnk2VFBiSFBYN2RWRVRjZFpIa1JUT3o0bmJPLVV3ZkhCXzk4azBtekpIX1l0clZ0X3o5MUtwb2RxMWljUVBUWHJMeDhmUlNQaHV2NnZHakhfd0RBSDNQbHlJU01qYnc4T1U0UTM?oc=5",
+  "title_cn": "卫星互联网低轨32组卫星发射成功",
+  "date": "2026-12-21",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "stdaily.com",
+  "source_cn": "中国科技网",
+  "source_en": "Science and Technology Daily",
+  "source_tier": 1,
+  "title_en": "Successful Launch of 32 Satellites for Low-Orbit Satellite Internet",
+  "summary_en": "China successfully launched a batch of 32 satellites intended for low-orbit satellite internet. The mission contributes to the expansion of national satellite constellation infrastructure.",
+  "companies": []
+ },
+ {
+  "id": "1a1aaa57dbced60b",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXA2VjhySGhjSldCOE0zUFhTTG9yTThqQjdnTkZ6X1hjek1acWgyVVlZbXctcFBodnh2a2ZHS25Gamp5dkF0WkthamwwdWhiLW44TE4yVW0wNFFuVjRERi13Y2dLaVZaYUZxb2UtdGxhWUc1UWFxVDJtaGlCajladg?oc=5",
+  "title_cn": "医药健康行业研究：AI赋能mRNA疫苗取得积极进展，AI制药实现又一突破",
+  "date": "2026-12-21",
+  "sector": "Biotech",
+  "news_type": "Breakthrough",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "AI-Enabled mRNA Vaccine Research Shows Positive Progress",
+  "summary_en": "PharmCube reports that AI-assisted research in mRNA vaccines has achieved positive progress, marking another breakthrough in AI-driven drug discovery. The article highlights advancements in applying artificial intelligence to vaccine development and pharmaceutical R&D.",
+  "companies": [
+   "PharmCube"
+  ]
+ },
+ {
+  "id": "2bea5dd99d97d67a",
+  "url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+  "title_cn": "优必选发布Thinker-RSI人形机器人自进化控制框架",
+  "date": "2026-12-21",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
+  "summary_en": "UBTECH Robotics introduced the Thinker-RSI framework, which utilizes world-model prediction and multimodal memory to enable self-improvement in humanoid robot control. The company reported that success rates for pick-and-place tasks on its Walker C1 model increased from 6% to 44% using this new system.",
+  "companies": [
+   "UBTECH"
+  ]
+ },
+ {
+  "id": "50334f67583786ae",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GT1V1YVBqM2p6YlpDb0xTQjRFa0lncXIzaG9vcTFWd2Y0eFVDZVhtOVhCalFkYzBwRXlzQjlBNVlVVkMwWWF5UlJtSnVsMmgzbmc?oc=5",
+  "title_cn": "北京人形中试验证平台实现“机器人造机器人”",
+  "date": "2026-12-21",
+  "sector": "Robotics",
+  "news_type": "Breakthrough",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "Beijing Humanoid Pilot Verification Platform Achieves 'Robots Building Robots'",
+  "summary_en": "The Beijing humanoid pilot verification platform has achieved the capability for robots to manufacture other robots, marking a significant milestone in automated production and self-replication within the humanoid robotics sector.",
+  "companies": []
+ },
+ {
+  "id": "abef3e6d7c586e79",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YUUliQjJPMWhKWW1KTjN2aDd2a29vY0w5T3BIRnptcm96QTlKeVo2SHllUjllNk90VEZJRmFWUDZFNXFadmpMMktjektLMkZoU1JZU0R6cEVUZ0doNWdaR2Z5X3luNVF5YndNV1NBRkg3TDJU?oc=5",
+  "title_cn": "湖北武汉已启动6G工业场景技术试验",
+  "date": "2026-12-21",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "Wuhan Launches 6G Industrial Scenario Technical Trials",
+  "summary_en": "Wuhan, Hubei province, has initiated technical trials for 6G in industrial scenarios. The move aims to test and validate 6G technologies within manufacturing and industrial applications.",
+  "companies": []
+ },
+ {
+  "id": "3d29bd7a551d9d38",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+  "title_cn": "美国参议院通过限制对华AI芯片出口法案，起因是英伟达丑闻",
+  "date": "2026-12-20",
+  "sector": "Semiconductors",
+  "news_type": "Geopolitics",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "US Senate Passes Bills Restricting AI Chip Exports Amid Nvidia Scandal",
+  "summary_en": "The US Senate passed three bills to tighten controls on chip exports to China, following the Nvidia scandal. The measures aim to restrict access to advanced AI chips and have raised concerns among Washington's trading partners. The move risks escalating tensions with Beijing and could trigger retaliatory actions regarding rare earths and other pressure points.",
+  "companies": [
+   "Nvidia"
+  ]
+ },
+ {
+  "id": "729dd4334637e936",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal",
+  "title_cn": "追觅科技因退出CES面临财务审查",
+  "date": "2026-12-20",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "Dreame faces financial scrutiny amid reports of CES withdrawal",
+  "summary_en": "Suzhou-based robot vacuum maker Dreame Technology reportedly withdrew from CES 2027 weeks before the event, canceling plans for a large booth. This move follows earlier ambitious expansions into smartphones and electric vehicles, raising questions about the company's financial stability and operational capacity.",
+  "companies": [
+   "Dreame Technology"
+  ]
+ },
+ {
+  "id": "c5eaa1bda0b8df05",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xVXRmWUZQNlhDQ0xhaThkaV9ITTZqRE5KT0hZd1lOUzNGdkZ5SnNlWkUxVF9OTXZESVllT05DSUZrd0FEcWhxQXVmUEJiZ0JGUU9fVg?oc=5",
+  "title_cn": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+  "date": "2026-12-20",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Edge AI on the Eve of a Breakthrough | Zhiyuan Man @ MEET2027",
+  "summary_en": "Zhiyuan Man, founder of ModelBest, discussed the imminent breakthroughs in edge-side AI at the MEET2027 conference. The article highlights the industry's focus on deploying advanced AI models directly on end-user devices.",
+  "companies": [
+   "ModelBest"
+  ]
+ },
+ {
   "id": "7d374b349745d4dd",
   "url": "https://pandaily.com/cxmt-backs-semight-wuhan-memory-test-equipment-project",
   "title_cn": "长鑫存储入股芯碁微装武汉存测设备项目",
@@ -15,6 +160,57 @@
   "companies": [
    "CXMT",
    "Semight"
+  ]
+ },
+ {
+  "id": "d9581b35069d0375",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hNzNHNldEbFg5YXhzdlFHREsyYmdBdS1BRWtlbFduZjNaZzBTdGRiUTlOQ183ZzhkTzZ5TWhGa2pBekRUS1ctY290RXdPb2liOGJpcTdkVF8xOXhZeE5XNg?oc=5",
+  "title_cn": "SensReal Intelligence 完成数千万元天使轮融资",
+  "date": "2026-12-20",
+  "sector": "AI",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "SensReal Intelligence Raises RMB 30 Million in Angel Round",
+  "summary_en": "SensReal Intelligence secured RMB 30 million in an angel financing round. The company name suggests a focus on sensing or real-time data technologies, potentially relevant to AI or robotics applications, though specific business details are not provided in the source text.",
+  "companies": [
+   "SensReal Intelligence"
+  ]
+ },
+ {
+  "id": "12cbfcfc6046d6e3",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbDh6alB0UnBUVjZGbzlfcEd3RXFrT0NIci03a3RMNENJNEpOWm1tZGV0ZWlacDFRbGFQMDdBeXJEUXRoWFhZNk5xMk1LblA2S2FpbzJfS1hhZnNBaF96Rg?oc=5",
+  "title_cn": "“中科第五纪”连续完成A3及Pre-B轮融资",
+  "date": "2026-12-20",
+  "sector": "AI",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "\"Zhongke Fifth Epoch\" Completes A3 and Pre-B Financing Rounds",
+  "summary_en": "The Chinese company Zhongke Fifth Epoch has completed its A3 and Pre-B funding rounds. The source text provides no further details regarding the specific technology sector, application areas, or the identity of investors involved in these financing events.",
+  "companies": [
+   "Zhongke Fifth Epoch"
+  ]
+ },
+ {
+  "id": "f665e07cd33176d7",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZTFxQXoxUU85LWhyWlh6bFVrR1NOSndLSVZQc01uYkpwbGlONEFZSXFobDZJWjlCcWJ1LVFrN3VRVi1DWjB5azR5cHB1dw?oc=5",
+  "title_cn": "开源社区反击Anthropic，「MIT+No Claude」许可证爆火，800+仓库已采用",
+  "date": "2026-12-20",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Open Source Community Pushes Back Against Anthropic: 'MIT+No Claude' License Gains Traction with Over 800 Repositories",
+  "summary_en": "The open-source community has adopted the 'MIT+No Claude' license in response to Anthropic's data usage policies. As of December 20, over 800 repositories have implemented this modified license, which retains MIT terms but explicitly prohibits the use of code for training or improving Claude models.",
+  "companies": [
+   "Anthropic"
   ]
  },
  {
@@ -100,6 +296,40 @@
   ]
  },
  {
+  "id": "6f9ae5870c3fdee4",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kZ291UjM2cWs5Y0lBN3g0eTR4WUlmRzJIR0x6UlRuZ2hDWUhjVEx4S1AxdkRmOVZHc29BNVFIb0R6SDE4c3JlanItWkExX3RvV3RFcQ?oc=5",
+  "title_cn": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+  "date": "2026-12-19",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "AI is Driving Bioengineering into the Programmable Era | Zhang Deqiang, Molecular Heart @ MEET2027",
+  "summary_en": "Zhang Deqiang of Molecular Heart presented at MEET2027, discussing how AI is transforming bioengineering towards a programmable era. The text provides only the presentation title and speaker affiliation without specific details on technologies, companies, or outcomes.",
+  "companies": [
+   "Molecular Heart"
+  ]
+ },
+ {
+  "id": "f9f94a31cd6a5148",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLaTYwemhyZTlpQzNFLXRZQ0IyelJqUzhDZkN4Y3FDRG8yd1IybEw0N21yOFZTOFR5SVVlQTJyVlRjRnpDSS05VHJPYmdzUGN0X0dJanZBWGNiRGRqTlRMM3pra3FOazlBdDRwT1J6ZnJFdVNUT2lVSXpBbU05UQ?oc=5",
+  "title_cn": "顶级风投年度展望：全球创新药开发，中国是关键驱动",
+  "date": "2026-12-19",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Top VC Annual Outlook: Global Innovative Drug Development, China is Key Driver",
+  "summary_en": "PharmCube reports on a top venture capital firm's annual outlook stating that global innovative drug development relies heavily on China as a key driver. The article highlights the significant role of Chinese innovation in the worldwide biotech landscape.",
+  "companies": [
+   "PharmCube"
+  ]
+ },
+ {
   "id": "a17242381b5ec0f7",
   "url": "https://pandaily.com/minimax-finance-last-exam-benchmark-ai-agents-financial-workflows",
   "title_cn": "MiniMax发布Finance Last Exam v1.0基准测试",
@@ -114,6 +344,75 @@
   "summary_en": "MiniMax launched Finance Last Exam v1.0, a benchmark evaluating AI agents on 28 real financial workflows and 1,346 checks. The test features strict red-line gates that kept all eight evaluated models below a 40 score.",
   "companies": [
    "MiniMax"
+  ]
+ },
+ {
+  "id": "3a65d98b16a228fd",
+  "url": "https://pandaily.com/bilibili-native-training-indextts-2-5-huawei-ascend-npu",
+  "title_cn": "B站完成IndexTTS 2.5在华为昇腾上的原生训练，吞吐量提升64.61%",
+  "date": "2026-12-19",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Bilibili Completes Native Training of IndexTTS 2.5 on Huawei Ascend, Boosting Throughput by 64.61%",
+  "summary_en": "Bilibili has completed the native training of its multilingual emotional speech synthesis model, IndexTTS 2.5, using Huawei Ascend Atlas 800T A2 hardware. This optimization resulted in a 64.61% increase in training throughput. The move demonstrates Bilibili's integration with domestic AI infrastructure.",
+  "companies": [
+   "Bilibili",
+   "Huawei"
+  ]
+ },
+ {
+  "id": "bb7b4cf5454a0b61",
+  "url": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+  "title_cn": "宇树开源UnifoLM-WBT-Dataset V3.0人形机器人操作数据集",
+  "date": "2026-12-19",
+  "sector": "Robotics",
+  "news_type": "Breakthrough",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Unitree Open-Sources UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+  "summary_en": "Unitree released UnifoLM-WBT-Dataset V3.0 on Hugging Face, a 300+ hour dataset containing 25,760 teleoperation episodes across 213 tasks. The data is provided in LeRobot v3.0 format to support research into humanoid robot manipulation capabilities.",
+  "companies": [
+   "Unitree"
+  ]
+ },
+ {
+  "id": "4db7152c73818b22",
+  "url": "https://pandaily.com/moxin-technology-moworld-4d-world-model-tops-triworldbench-huawei-ascend",
+  "title_cn": "沐芯科技MoWorld 4D世界模型登顶TriWorldBench",
+  "date": "2026-12-19",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Moxin Technology's MoWorld 4D World Model Tops TriWorldBench",
+  "summary_en": "Moxin Technology released MoWorld, an Ascend-native 4D world model that ranked first on the TriWorldBench evaluation. The model achieved a score of 73.89 across six multi-view evaluation dimensions.",
+  "companies": [
+   "Moxin Technology"
+  ]
+ },
+ {
+  "id": "015112c446b96184",
+  "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper",
+  "title_cn": "深度求索开源3FS vnext存储架构与系统论文",
+  "date": "2026-12-19",
+  "sector": "AI",
+  "news_type": "Breakthrough",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper",
+  "summary_en": "DeepSeek released a paper on its 3FS vnext storage architecture, featuring erasure coding and a chunk-API KVCache client. The system supports 1 EiB of total storage and handles over 100 trillion daily tokens.",
+  "companies": [
+   "DeepSeek"
   ]
  },
  {
@@ -293,6 +592,23 @@
   "companies": []
  },
  {
+  "id": "d5522fdf347defee",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjZEhxYVlpN0VIZWJsSUJ2UjVxUm5BVFlmb3ZYZnlfX0pkUS1EclF6MUxlMUVTTHFMRFdBVjdJVkIzalhDVWUwZEd1WS1nbTFyZ3dr?oc=5",
+  "title_cn": "*ST航图：王奕翔先生因个人原因申请辞去公司副总经理、董事会秘书职务",
+  "date": "2026-12-18",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "*ST Hangtu: Vice President and Board Secretary Wang Yixiang Resigns for Personal Reasons",
+  "summary_en": "Wang Yixiang has resigned from his positions as vice president and board secretary of *ST Hangtu due to personal reasons. The company disclosed this personnel change, which is a standard corporate governance update.",
+  "companies": [
+   "*ST Hangtu"
+  ]
+ },
+ {
   "id": "e4b3ac34d8863137",
   "url": "https://www.scmp.com/tech/big-tech/article/3378666/ant-and-disney-team-bring-alipay-tap-and-pay-feature-shanghai-resort",
   "title_cn": "蚂蚁集团与迪士尼合作在上海迪士尼乐园部署支付宝“碰一下”支付功能",
@@ -377,6 +693,23 @@
   "title_en": "China's Brain-Computer Interface Advances Lead Global Tech Race",
   "summary_en": "China has advanced its leadership in brain-computer interfaces (BCIs) through significant clinical milestones. Patients received NEO, the world's first commercially approved brain implant. Additionally, a device restored verbal communication for a patient with a degenerative disease, and another showed potential in treating depression. BCIs were designated as one of six national priority technologies.",
   "companies": []
+ },
+ {
+  "id": "247952a381d38247",
+  "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+  "title_cn": "中芯微（Rayson）港交所首日涨53%，募资10.1亿港元",
+  "date": "2026-12-18",
+  "sector": "Semiconductors",
+  "news_type": "Capital",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "Chinese chipmaker Rayson soars in Hong Kong debut after raising US$129m",
+  "summary_en": "Independent embedded memory maker Rayson Hi-Tech surged up to 53% in its Hong Kong IPO debut, closing at HK$313 (up 43.6%) after raising HK$1.01 billion (US$129 million). The retail offering was 713 times oversubscribed with over 46,000 applicants.",
+  "companies": [
+   "Rayson Hi-Tech"
+  ]
  },
  {
   "id": "2414541417ef3fb3",
@@ -526,6 +859,21 @@
   "companies": []
  },
  {
+  "id": "b42dafc2a3ed8450",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iWE0yZ2VNdmFwQ3FDakRGZGNrZVZtOUswcWVOaXlIS1ZaSlBKTWxMbXlNLU5aT2FXZ2l1dHpIbVZVcGRpak5xOVRIS1pEcE1ETFE?oc=5",
+  "title_cn": "高频PFC电路SiC肖特基二极管结温瞬态波动与热阻在线观测建模",
+  "date": "2026-12-18",
+  "sector": "Semiconductors",
+  "news_type": "Breakthrough",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "Modeling Online Observation of Junction Temperature Transients and Thermal Resistance in SiC Schottky Diodes for High-Frequency PFC Circuits",
+  "summary_en": "The article presents a modeling approach for online observation of junction temperature transients and thermal resistance in Silicon Carbide (SiC) Schottky diodes within high-frequency Power Factor Correction (PFC) circuits. The text provides the title and source only, offering no specific experimental data, company involvement, or performance metrics.",
+  "companies": []
+ },
+ {
   "id": "794b4d1eaefab9e6",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oTHZjaXM2QXlxYXlPZnE3a0wwS2x0UEJvVnNBN2ViRUlvWWNxZy15ZWs5Unh0dmpsMC1BVmFZOVBTa0NiTksxbjh6ajg0cnlfUXZr?oc=5",
   "title_cn": "腾讯发布混元图像3.5，一次可参考5 张图连续改图；阿里模型与应用服务年化经常性收入突破300 亿元，提前三个月达标",
@@ -575,6 +923,23 @@
   "summary_en": "WEY launched the V8 and V9 pure electric SUVs starting at 269,800 RMB. The vehicles feature semi-solid state batteries, enabling a 260 km range after just 10 minutes of charging.",
   "companies": [
    "WEY"
+  ]
+ },
+ {
+  "id": "db67d15a751dba64",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wXy16amU4TS1rVVZMVWw3LU5aQ2VBN0VVZHExUXg0M0xySDhxZEFycGNJSGs0TGdfVG0zYU9JXy1DSXduMGlLLQ?oc=5",
+  "title_cn": "上汽大众傅强：智驾软件不收费，坚持免费+普惠+兜底",
+  "date": "2026-12-18",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "SAIC-Volkswagen's Fu Qiang: Intelligent Driving Software Will Remain Free",
+  "summary_en": "Fu Qiang of SAIC Volkswagen stated that the company will not charge for intelligent driving software, adhering to a strategy of free access, broad availability, and safety guarantees. This announcement outlines a pricing and service strategy for ADAS features.",
+  "companies": [
+   "SAIC Volkswagen"
   ]
  },
  {
@@ -820,6 +1185,21 @@
   "companies": [
    "Yinwa Fund"
   ]
+ },
+ {
+  "id": "2f4e5aa5ed4eee27",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02T1NyUUNXT2Y2VG5FbTVyVnRlT3g1OXR2cFhSSnJnOEdrVDlZZFBibmYyeE5BVjFJLXZoSndBdjlwNXlYWlBFX0lKOUhiQnU4eFRwQ21ZR3V1TVl3UW0wNg?oc=5",
+  "title_cn": "赋能百业 智启新程 智云城市·七台河发布会暨智云龙江TokenHub上线仪式举行 张涛出席",
+  "date": "2026-12-17",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "Zhiyun City Qitaihe Launch and Zhiyun Heilongjiang TokenHub Online Ceremony Held",
+  "summary_en": "A launch ceremony for 'Zhiyun City' in Qitaihe and the online debut of 'Zhiyun Heilongjiang TokenHub' were held. Zhang Tao attended the event. The text provides no further details on the technology, participants, or specific capabilities of the platform.",
+  "companies": []
  },
  {
   "id": "f30e68c6b01daf1e",
@@ -1237,6 +1617,23 @@
   ]
  },
  {
+  "id": "90e7569dcee6cc14",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6VU9XSThvc3RFd055b0lxSGY0RlJEZ1huTm03LXRMVnRILXJzQWtqV1YySlFvanpTZ3hwQlFKR3BwMjBBR3pTM1U2cExjcmFFcG53Yw?oc=5",
+  "title_cn": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+  "date": "2026-12-17",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Tencent Hunyuan Releases Hy Image 3.5 for Precise Professional Creative Workflows",
+  "summary_en": "Tencent has launched the Hy Image 3.5 model, part of its Hunyuan suite. The release focuses on enabling precise and controllable workflows for professional creative tasks. No specific performance metrics or commercial availability details were provided in the source text.",
+  "companies": [
+   "Tencent"
+  ]
+ },
+ {
   "id": "e86d6a2762de0414",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYlpyS3JkNXR0VEg1YU9ZSXZvS28xdjlkc01fdkJBR3g2WVpjYUtNREtLRUFrQXp1Q2tiSmhyQy1KMV8xbHQzVlpjSEExQnIzS3pmQ0g0VnZKVWQzUW05TlBCNG4tdGk1ai05ME1UcEFaYjJzMkhYWUpHankxbkRZRg?oc=5",
   "title_cn": "医药生物行业周报（26年第50周）：国内资产迎来密集的催化，建议关注创新资产海外进展",
@@ -1408,6 +1805,36 @@
   ]
  },
  {
+  "id": "cb836c660092a3fa",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yZFNxR0dNXzV3dV9ac1YxbTFtNURabmJRNFJLUW5aVFZCRV9qMDF2eXVzMm1tbUJmTkRNT24yY3hDQ1h6U1E1ZnJncC1xYjdZNE5F?oc=5",
+  "title_cn": "中国低轨星座出海，有新进展！",
+  "date": "2026-12-17",
+  "sector": "Space",
+  "news_type": "Corporate",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "New Progress in China's Low-Orbit Satellite Constellation Expansion Overseas",
+  "summary_en": "EE Times China reports that Chinese low-orbit satellite constellation projects are making new progress in their international expansion. Specific details regarding the companies involved, technical milestones, or commercial agreements are not provided in the source text.",
+  "companies": []
+ },
+ {
+  "id": "ad325994ef5f98d4",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ial9KaXJ5d1RnY1czb04zZ1hJM29PSjVNSUs2V2xVMVljN0tBQWdSX0xBOEZTZXlnSzhOSDFFdjhOMjNtQkMyMmVOQTI3ZnI3QzFj?oc=5",
+  "title_cn": "从 IIC Shenzhen 2026 看 2027：AI 渗透下的确定性与非共识",
+  "date": "2026-12-17",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "eet-china.com",
+  "source_cn": "电子工程专辑",
+  "source_en": "EE Times China",
+  "source_tier": 2,
+  "title_en": "Perspectives on 2027 from IIC Shenzhen 2026: Certainty and Non-Consensus in AI Penetration",
+  "summary_en": "The article analyzes trends observed at the International Integrated Circuit Conference (IIC) Shenzhen 2026 to forecast developments for 2027, focusing on the penetration of Artificial Intelligence. It discusses market expectations regarding 'certainty' and 'non-consensus' in the sector. No specific companies, financial figures, or concrete product launches are detailed in the provided text.",
+  "companies": []
+ },
+ {
   "id": "c043b63159dbd445",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuWUdURHduUl9YRFJCS2t6Xy1PY1IxdmNDUy1oU3lfcnlITDhJaFNtUTFnWFlzTEgxaFRacnpIU2ktaE9rV2l1MA?oc=5",
   "title_cn": "比亚迪在英国起诉捷豹路虎 力挺方程豹钛7原创设计",
@@ -1423,6 +1850,23 @@
   "companies": [
    "BYD",
    "Jaguar Land Rover"
+  ]
+ },
+ {
+  "id": "86eefa6270b142df",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90WXNSb0ptcWZRcGNIS2g5ZWxNNUphOUZLMkFmbWd3QldpbTZacXQ0bWkyTzdRREZ4MWJFcl9fYnFTalZKOE13dA?oc=5",
+  "title_cn": "特斯拉辅助驾驶套件限时转移，老车主6.4万元权益可免费转至新车",
+  "date": "2026-12-17",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Tesla FSD Transfer Offer: Old Owners Can Transfer 64,000 RMB Benefit to New Cars",
+  "summary_en": "Tesla is allowing owners of older vehicles to transfer the value of their Full Self-Driving (FSD) package, valued at approximately 64,000 RMB, to a new Tesla purchase without additional cost. This limited-time promotion aims to incentivize upgrades within the Chinese market by preserving the software investment for existing customers switching to newer models.",
+  "companies": [
+   "Tesla"
   ]
  },
  {
@@ -2103,6 +2547,21 @@
   ]
  },
  {
+  "id": "1be7a54dd06ba77e",
+  "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378289/g20-doral-declaration",
+  "title_cn": "G20领导人通过《多拉尔宣言》聚焦AI与供应链",
+  "date": "2026-12-16",
+  "sector": "AI",
+  "news_type": "Policy",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "G20 Leaders Adopt Doral Declaration on AI and Supply Chains",
+  "summary_en": "G20 leaders adopted the 'Doral Declaration' at a summit hosted by US President Donald Trump in Miami. The statement urges cutting regulatory red tape, ensuring energy abundance, supporting private-sector-led innovation including in artificial intelligence, and keeping global supply chains open. Brazil refused to sign due to objections regarding trade language, forced labour, and energy security.",
+  "companies": []
+ },
+ {
   "id": "95e38fbc89b03ace",
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tUnZydDFFZVQ2bG5NU2Nqc2tldy1reDhzVzVTdXJyUzVaYWRhcW44MVF5QWowTHdoV0MyQ0p4bXQtQmkxWHhqelppSElWM1NUNFk2cw?oc=5",
   "title_cn": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
@@ -2485,6 +2944,38 @@
   ]
  },
  {
+  "id": "2aa6342fc9e0ce83",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxaHlqZWNjODZJRk1Ca18tSUZCYjRJM2c5aGxMN2MtOXNsS1hvcXJZZE1QQ3JYY0NtZU8xN1VuNC1ubFRhcFZGRA?oc=5",
+  "title_cn": "全球最小TTS模型开源！体积仅11.5MB，树莓派上跑出9.6倍实时速度",
+  "date": "2026-12-16",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "World's Smallest TTS Model Open-Sourced: 11.5MB Size, 9.6x Real-Time Speed on Raspberry Pi",
+  "summary_en": "An open-source Text-to-Speech (TTS) model with a size of only 11.5MB has been released. It achieves 9.6 times real-time speed when running on a Raspberry Pi platform.",
+  "companies": []
+ },
+ {
+  "id": "70e396871ff4e43a",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBES0lfdmZacGd0U2hBbFlxYUo2QjdrbkFQblQ0Nl9QNFJUTG9WdFVpSEtlWlZScGJBcDZpV3ZKSFFscC1SVlpyTg?oc=5",
+  "title_cn": "北汽L3自动驾驶试点一年：20.8万公里零违章零事故",
+  "date": "2026-12-16",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "BAIC L3 Autonomous Driving Pilot: 208,000 km with Zero Violations or Accidents",
+  "summary_en": "BAIC's L3 autonomous driving pilot program has accumulated 208,000 kilometers over one year with zero traffic violations and zero accidents. The trial demonstrates the operational safety of BAIC's Level 3 self-driving technology in real-world conditions.",
+  "companies": [
+   "BAIC"
+  ]
+ },
+ {
   "id": "f1284f2f9a391538",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lS2FNMmtTbWpkWWpnSW1pUkNudWhOOGtWcnlHdXBvRkt2Tm44dFFwdElLR3BCbVlyT1hmYnVvUVJvWndWNzZ5Wm9TQjNFNlQwQ1E?oc=5",
   "title_cn": "266.5亿超大单！华为昇腾超节点斩获，7家中标",
@@ -2726,6 +3217,23 @@
   "companies": []
  },
  {
+  "id": "dfa21ee2c2e2ed23",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51SWZsVGN4ZnlwV3hnOE5pRUkxOTA4Ym1OUDZ6LWhyRVVod185cXZRY0d3YlM1N20tT0J3T2tIMGRCR1ZPXzh3emZ0RmRZQTdMdTEtSEFvS1dLYzg?oc=5",
+  "title_cn": "中国工业报社赴潮州市东跃设备有限公司调研",
+  "date": "2026-12-16",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "cinn.cn",
+  "source_cn": "中国工业新闻网",
+  "source_en": "China Industry News",
+  "source_tier": 1,
+  "title_en": "China Industry News Visits Chaozhou Dongyue Equipment Co., Ltd. for Research",
+  "summary_en": "Reporters from China Industry News conducted a research visit to Chaozhou Dongyue Equipment Co., Ltd. in Chaozhou City. The article reports on the visit but provides no specific details regarding technological breakthroughs, product launches, financial figures, or strategic developments.",
+  "companies": [
+   "Chaozhou Dongyue Equipment"
+  ]
+ },
+ {
   "id": "6a83914231bbc1fe",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MR2ZCUndtQkliYk9SRW84elBUdzRsZXdpaU5fTm1RTHRFSDdnQ3Z6OE0zdzlicXdiNzFxQ0JCaTVwck9pM3h4dHdwQy1fN3JxS2VlcEJuaEdyMGM?oc=5",
   "title_cn": "中源技术冲刺北交所IPO：去年第四大客户销售收入全年低于前四月",
@@ -2906,6 +3414,55 @@
   "companies": [
    "Volcano Engine",
    "ByteDance"
+  ]
+ },
+ {
+  "id": "6ee434174ad3b576",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81QkdsaXpRWFg4YU14QXRPTWhQMF9vemdnOERVSFFkT1NDN1duWUtOdEVFcHozQkdTTEduUTk3Mk03SmlaajV0RFB4Q25GVC1TZDZv?oc=5",
+  "title_cn": "上市公司跨界养猴狂揽30亿商业价值 揭秘资本新风口背后的财富逻辑",
+  "date": "2026-12-16",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Public Company Crosses into Monkey Farming, Generating 3 Billion in Commercial Value",
+  "summary_en": "A Chinese public company has entered the monkey farming industry, reportedly generating 3 billion yuan in commercial value. The article analyzes the capital logic and trends behind this unconventional business pivot.",
+  "companies": []
+ },
+ {
+  "id": "29736d39cc3fc8c4",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xZy1lQlkwaWpFLURHUmpESjZFSk51bndrVDdLeU5SZzh3M2Mwd2ZIb1BRbUNwd2RVYTVkaDVBYzd3dHdEblhoQ09YazA0dkhqZ0hvMTRhR084YlNJVjBtMw?oc=5",
+  "title_cn": "格度科技完成数百万人民币天使轮融资",
+  "date": "2026-12-16",
+  "sector": "AI",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Gedu Technology Secures Millions in RMB Angel Financing",
+  "summary_en": "Gedu Technology has secured millions of RMB in an angel round of financing. The specific use of funds, investor details, and the company's sector focus are not provided in the source text.",
+  "companies": [
+   "Gedu Technology"
+  ]
+ },
+ {
+  "id": "996f766c000f0ff7",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HZThJWWVoWVRjbU9VNC10d3VvZkJTdmdUaDRJRmtwdGpMZU5FRHQyQ3JnY3puNVBTTEJGUmQweEtxYnFCWVJVOF9QQlBZZVIxRGxaWDA4cmo1Q28?oc=5",
+  "title_cn": "基石药业：CS5006完成澳大利亚首例患者入组并获中国IND批准",
+  "date": "2026-12-16",
+  "sector": "Biotech",
+  "news_type": "Product",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "CStone Pharmaceuticals: CS5006 Enrolls First Patient in Australia and Receives Chinese IND Approval",
+  "summary_en": "CStone Pharmaceuticals announced that its drug candidate CS5006 has enrolled its first patient in Australia. The company also received Investigational New Drug (IND) approval from China's regulatory authorities for the same candidate.",
+  "companies": [
+   "CStone Pharmaceuticals"
   ]
  },
  {
@@ -3349,6 +3906,21 @@
   "companies": [
    "Hygon"
   ]
+ },
+ {
+  "id": "960b01f4ea7b874b",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain",
+  "title_cn": "若无中国竞争，美国车企可能得不偿失",
+  "date": "2026-12-15",
+  "sector": "Green Tech",
+  "news_type": "Policy",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "Without Chinese competition, US carmakers may lose more than they gain",
+  "summary_en": "The US House passed the Connected Vehicle Security Act of 2026 on December 9, potentially barring major Chinese carmakers from the US market until around 2042 via 15-year restrictions with possible extensions. This legislative action complements existing barriers, including 100% Section 301 tariffs on Chinese electric vehicles implemented in 2024. The article argues that excluding Chinese competition could negatively impact US automakers.",
+  "companies": []
  },
  {
   "id": "7208289c2940e88a",
@@ -5626,6 +6198,23 @@
   ]
  },
  {
+  "id": "1918024fd220578d",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxQjU5b3o2LUVDR1NUSmVDTTNlWFlvUjR0Y1c5dUc4LTFKWXd1TWZETm9FZFNHMFdjeGRtVlN0Z0RHdzdJTXM4aw?oc=5",
+  "title_cn": "北汽L3自动驾驶试点累计里程破20万公里 全程零事故零违章",
+  "date": "2026-12-14",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "BAIC L3 Autonomous Driving Pilot Accumulates 200,000 km with Zero Accidents",
+  "summary_en": "BAIC's Level 3 autonomous driving pilot program has reached a cumulative mileage of 200,000 kilometers. The trial reported zero accidents and zero traffic violations throughout the testing period.",
+  "companies": [
+   "BAIC"
+  ]
+ },
+ {
   "id": "f3f6e8f07a671be0",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEUkZxcHNfX0tNd3YxLVlESHQ3TENFQnJ3ZEhNS0laVTlPZHI1eGNMODVVZkY2b1czRzBaQUpaQzU4cXdUa08taW1lbEhfMEQzVnc?oc=5",
   "title_cn": "中国电信柯瑞文：加速推动量子科技和产业的深度融合",
@@ -6117,6 +6706,21 @@
   "source_tier": 1,
   "title_en": "AI's Challenge to Traditional Cryptography Emerges Early: Academicians Urge Faster R&D, Firms Explore 'Quantum + AI'",
   "summary_en": "Chinese academicians have called for accelerated research and development in cryptography due to the emerging threat posed by artificial intelligence to traditional cryptographic systems. In response, enterprises are exploring integrated solutions combining quantum technologies with AI to enhance security resilience against advanced computational attacks.",
+  "companies": []
+ },
+ {
+  "id": "d51e950b1ab49e09",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DUDhGN0dfRW5qTG9tUl9NS0NxN1hOMEZUUEMwZFdadF9WTmd3YTFxemlIZS10WE9JZW0xYjRmZWFHNEJMZTlsUXBwazlhcE1qNVRwQzF1emVSM1poMlE?oc=5",
+  "title_cn": "国产康复机器人订单“爆满”",
+  "date": "2026-12-13",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "Domestic Rehabilitation Robot Orders 'Fully Booked'",
+  "summary_en": "Chinese domestic rehabilitation robots are experiencing a surge in orders, described as 'fully booked'. The report highlights strong market demand for locally produced rehabilitation robotics without specifying particular companies or quantitative figures.",
   "companies": []
  },
  {
