@@ -47,6 +47,23 @@
   "companies": []
  },
  {
+  "id": "14ac6ad654afc9f3",
+  "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+  "title_cn": "字节跳动前AI负责人吴永辉离职赴美",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "ByteDance’s former AI chief Wu Yonghui leaves company for US",
+  "summary_en": "Wu Yonghui, former head of AI at ByteDance, has left the company and is now in the United States. His departure follows a leadership reshuffle earlier this month that significantly reduced his decision-making authority. Sources indicate senior management dissatisfaction with the progress of ByteDance's foundation models.",
+  "companies": [
+   "ByteDance"
+  ]
+ },
+ {
   "id": "f9b44282926fa7fd",
   "url": "https://pandaily.com/hpc-ai-tech-colossal-ai-world-model-training-pipeline-huawei-ascend",
   "title_cn": "HPC-AI科技Colossal-AI在华为昇腾上完成端到端世界模型训练流水线",
@@ -62,6 +79,24 @@
   "companies": [
    "HPC-AI Tech",
    "Huawei"
+  ]
+ },
+ {
+  "id": "ff85440e3c34d3d4",
+  "url": "https://pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source",
+  "title_cn": "上海交大IPADS与华为诺亚实验室发布形式化验证智能体微内核vHarness并开源veriDSH",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "SJTU IPADS and Huawei Fields Lab Unveil Verified Agent Microkernel vHarness and Open-Source veriDSH",
+  "summary_en": "Shanghai Jiao Tong University's IPADS lab and Huawei Fields Lab introduced vHarness, a formally verified microkernel designed for AI agent runtimes. They also open-sourced veriDSH, the DeepSeek Harness. The initiative focuses on providing secure and reliable foundational software layers for AI agents.",
+  "companies": [
+   "SJTU IPADS",
+   "Huawei Fields Lab"
   ]
  },
  {
@@ -2277,6 +2312,21 @@
    "JD.com",
    "Dreame"
   ]
+ },
+ {
+  "id": "c92460021847203b",
+  "url": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+  "title_cn": "港金融業員工因擔心網絡攻擊取消聖誕假期",
+  "date": "2026-12-22",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "Hong Kong Finance Staff Cancel Christmas Holidays Amid Cyberattack Fears",
+  "summary_en": "Financial firms in Hong Kong are reporting that staff are cancelling Christmas holidays to monitor computer systems and guard against potential cyberattacks. Sources cite a wave of hacking incidents as the sector goes on high alert, with hackers targeting the holiday period when security personnel are typically away.",
+  "companies": []
  },
  {
   "id": "7c1d9dfcd2eece93",

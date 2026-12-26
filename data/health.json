@@ -1,29 +1,66 @@
 {
- "last_run": "2026-12-25T04:40:18+00:00",
- "status": "ok",
+ "last_run": "2026-12-26T04:34:36+00:00",
+ "status": "fail",
  "provider": "qwen",
  "model": "qwen3.7-flash",
  "concurrency": 4,
  "sources": {
   "total": 40,
-  "empty": 0,
-  "empty_ids": []
+  "empty": 36,
+  "empty_ids": [
+   "t_ai",
+   "t_ai_corp",
+   "t_ai_policy",
+   "t_robot",
+   "t_robot_cap",
+   "t_semi",
+   "t_semi_cap",
+   "t_semi_geo",
+   "t_quantum",
+   "t_6g",
+   "t_network",
+   "t_bio",
+   "t_bio_cap",
+   "t_green",
+   "t_green_pol",
+   "t_ev",
+   "t_space",
+   "t_space_ai",
+   "t_space_con",
+   "t_policy",
+   "s_ijiwei",
+   "s_eet",
+   "s_eefocus",
+   "s_qbitai",
+   "s_zhiding",
+   "s_cinn",
+   "s_taibo",
+   "s_c114",
+   "s_cww",
+   "s_energy",
+   "s_d1ev",
+   "s_cada",
+   "s_pharmcube",
+   "s_36kr",
+   "t_jiqizhixin",
+   "r_fierce"
+  ]
  },
  "items": {
-  "raw_fetched": 2642,
-  "off_whitelist_dropped": 679,
-  "in_whitelist": 723,
-  "deduped_before_enrich": 85,
-  "new": 250,
-  "deferred": 170,
-  "enriched": 100,
-  "failed": 20,
-  "deduped_on_merge": 31,
-  "archive_total": 6217
+  "raw_fetched": 90,
+  "off_whitelist_dropped": 0,
+  "in_whitelist": 80,
+  "deduped_before_enrich": 0,
+  "new": 56,
+  "deferred": 0,
+  "enriched": 26,
+  "failed": 0,
+  "deduped_on_merge": 23,
+  "archive_total": 6220
  },
  "by_sector": {
-  "AI": 1255,
-  "Digital Connectivity": 1103,
+  "AI": 1257,
+  "Digital Connectivity": 1104,
   "Green Tech": 960,
   "Semiconductors": 841,
   "Robotics": 736,
@@ -43,8 +80,8 @@
   "量子": 2
  },
  "by_news_type": {
-  "Corporate": 2515,
-  "Product": 1582,
+  "Corporate": 2517,
+  "Product": 1583,
   "Policy": 636,
   "Capital": 619,
   "Breakthrough": 511,
@@ -58,11 +95,11 @@
   "第一电动网": 486,
   "C114通信网": 384,
   "通信世界网": 383,
-  "Pandaily": 351,
+  "Pandaily": 352,
   "与非网": 332,
   "医药魔方": 327,
   "量子位": 292,
-  "南华早报": 277,
+  "南华早报": 279,
   "中国工业新闻网": 241,
   "爱集微": 229,
   "21世纪经济报道": 175,
@@ -112,9 +149,8 @@
   "AI Weekly": 1,
   "科学技术部": 1
  },
- "problems": [],
- "sample_errors": [
-  "ValueError: 板块越界: ''",
-  "ValueError: 板块越界: 'Geopolitics'"
- ]
+ "problems": [
+  "36/40 个信源返回空：t_ai, t_ai_corp, t_ai_policy, t_robot, t_robot_cap, t_semi, t_semi_cap, t_semi_geo"
+ ],
+ "sample_errors": []
 }
