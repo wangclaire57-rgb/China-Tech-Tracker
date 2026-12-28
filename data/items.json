@@ -1,5 +1,429 @@
 [
  {
+  "id": "144ee736745438ef",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEZvVnNraHQ5ZTdJcFNUZHM0amItcVFvR2N5TnhNZVdJSHVXZFJPc0hUUHlXaElNTVhiVUlfem9SaHBJbnRqalo4Sm94OVJFZGlyc0R3NlpaX0s3MGF2blliTGl3MTBvdkowSTNEdEhtZEs0Yl9DcU42bVBDMzJHSg?oc=5",
+  "title_cn": "强生创新制药：以突破性创新回应临床需求",
+  "date": "2026-12-28",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "news.cn",
+  "source_cn": "新华网",
+  "source_en": "Xinhua",
+  "source_tier": 1,
+  "title_en": "J&J Innovative Medicine: Responding to Clinical Needs with Breakthrough Innovation",
+  "summary_en": "Xinhua publishes a headline and brief snippet regarding J&J Innovative Medicine's focus on clinical needs. The provided text contains no specific details, data, or factual events beyond the title itself.",
+  "companies": [
+   "J&J Innovative Medicine"
+  ]
+ },
+ {
+  "id": "398c7952606e4160",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hVE9ZOFhyTnB5NzlzVGZrRDIxaTZRRlIwYWxPTTNwSjdrTWFERXNqLUFXMXBLQURxOHN2ZEI4YVpNRWctVU5od1NwaWdLNGp4T0pR?oc=5",
+  "title_cn": "优必选工业人形机器人累计下线突破5000台",
+  "date": "2026-12-28",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "UBTECH Industrial Humanoid Robots Cumulative Output Exceeds 5,000 Units",
+  "summary_en": "UBTECH announced that its industrial humanoid robots have achieved a cumulative production milestone of over 5,000 units. This figure reflects the company's manufacturing output and deployment progress in the industrial sector.",
+  "companies": [
+   "UBTECH"
+  ]
+ },
+ {
+  "id": "76896658073e9fa8",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmenk1RTJ5eFp4enktRWxsOVN3NE10NlIxZmlNQXI5SmJTbzBiNHgtUlNXQkJMODBiZEtRY1NiRnE3V1BCcnBveW1YWjVnVHZLb0o0?oc=5",
+  "title_cn": "穿越者壹号（CYZ1）回收系统研制取得新进展：地面弹伞试验顺利完成",
+  "date": "2026-12-28",
+  "sector": "Space",
+  "news_type": "Breakthrough",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "CYZ1 Recovery System Development Update: Ground Parachute Ejection Test Completed",
+  "summary_en": "The CYZ1 recovery system has achieved a new milestone with the successful completion of ground parachute ejection tests. This development marks progress in the engineering and testing phase of the recovery mechanism for the CYZ1 project.",
+  "companies": []
+ },
+ {
+  "id": "f945e07855cfae65",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWY05Ua3FiNEJrdmN4NjBOTUZXYURidTk0S1FoUzFjLVRwX2tOVEJaRVRrbFhGZE1jSEJ2UTQtaGhBTTZyZWdJY2FZaFBLbUZYekxN?oc=5",
+  "title_cn": "比亚迪追加投资地平线",
+  "date": "2026-12-28",
+  "sector": "Robotics",
+  "news_type": "Capital",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "BYD Increases Investment in Horizon Robotics",
+  "summary_en": "BYD has increased its investment in Horizon Robotics, a Chinese autonomous driving technology company. The specific financial details and the resulting valuation or equity stake were not disclosed in the provided source text.",
+  "companies": [
+   "BYD",
+   "Horizon Robotics"
+  ]
+ },
+ {
+  "id": "67d563f6659fee02",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKMmtEdDk4TklKdXplLUFjc09xTUg5RWhsZ096amtweUprbks4Y0RhdWhkQlZ2OXBNMmdyZHB3NVpVa2ozcWhQbXNlRVEzTFVCQ1Iw?oc=5",
+  "title_cn": "2026年我国人形机器人出货量占全球九成以上",
+  "date": "2026-12-28",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "China's Humanoid Robot Shipments Account for Over 90% of Global Total in 2026",
+  "summary_en": "In 2026, China's humanoid robot shipments accounted for more than 90% of the global total. The source does not specify which companies were involved or provide detailed shipment numbers.",
+  "companies": []
+ },
+ {
+  "id": "92eda093a89002ba",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdThQaHlCQkMyTU04T0lfMUplWEVFM3lfQXNrOF9UdklGdmdmbU9oSUdMbTFSV1REMHp5eGg5VVp2a1ZoSUVIRnZkckhvazQ3MFJF?oc=5",
+  "title_cn": "湖南低空与涟源市人民政府签署战略合作协议",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Hunan Low-Altitude Economy Signs Strategic Cooperation Agreement with Lianyuan Municipal Government",
+  "summary_en": "Hunan Low-Altitude, a local entity focused on low-altitude economy development, signed a strategic cooperation agreement with the Lianyuan Municipal People's Government. The partnership aims to advance regional infrastructure and applications in the low-altitude sector.",
+  "companies": [
+   "Hunan Low-Altitude"
+  ]
+ },
+ {
+  "id": "4e02dd01b4050ce1",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZUo1T25yQmZ3SkE2LXVhR1NNdmZxRVE0WXhKbURsVHBJaTFIc3FaMHE2QVM0Yy05YWpEX2NsNE5mWUJXb3FUSHl0U1VxUHRwT0E4?oc=5",
+  "title_cn": "智星空间无人机MiniSAR产线落子成都东部新区",
+  "date": "2026-12-28",
+  "sector": "Space",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Zhixing Space UAV MiniSAR Production Line Settles in Chengdu Eastern New Area",
+  "summary_en": "Zhixing Space has established a production line for its MiniSAR (miniature Synthetic Aperture Radar) drones in the Eastern New Area of Chengdu. The move indicates the company's expansion into manufacturing capabilities for satellite-grade radar technology integrated into unmanned aerial vehicles.",
+  "companies": [
+   "Zhixing Space"
+  ]
+ },
+ {
+  "id": "fac309cfc70ac881",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1WTZmZ0NTZXlna0ZPNExqX0daRENHa1puVi10T096ZnNWNnFnSUFyQ3ZzV1hqeFNDdzlRelByVWZmNW9JbFd2QVVTdWZkT2JfdkI0?oc=5",
+  "title_cn": "吴福元院士：人类探月进入“嫦娥时代”，应探索建立月球研究“中国学派”",
+  "date": "2026-12-28",
+  "sector": "Space",
+  "news_type": "Policy",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Academician Wu Fuyuan: Human Lunar Exploration Enters the \"Chang'e Era\", Should Explore Establishing a Chinese School of Lunar Research",
+  "summary_en": "Academician Wu Fuyuan stated that human lunar exploration has entered the \"Chang'e Era\" and advocated for the establishment of a \"Chinese school\" of lunar research. The text contains no specific technical milestones, product launches, or capital figures.",
+  "companies": []
+ },
+ {
+  "id": "990f7c3bfe953ac1",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uV2hiLXRZcUI5UUNKbEU1NzU2bVI1NmJSdFVnb1hSTDVucTl0N1ROS1ltQnZkQ21QQm0zWWI3TWEyS25XdEVaNjJCWGpiR3pHYkhj?oc=5",
+  "title_cn": "广东：聚焦脑机接口、低空经济、具身智能等领域，建设一批高水平战略特色学院",
+  "date": "2026-12-28",
+  "sector": "Robotics",
+  "news_type": "Policy",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Guangdong to Build Strategic Colleges Focused on BCI, Low-Altitude Economy, and Embodied AI",
+  "summary_en": "The Guangdong provincial government plans to establish a series of high-level strategic characteristic colleges. These institutions will focus on emerging technology sectors including brain-computer interfaces (BCI), the low-altitude economy, and embodied AI, aiming to develop specialized talent and support innovation in these fields.",
+  "companies": []
+ },
+ {
+  "id": "9e474a06a130e925",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZW9XTHp3R0JGMC13WlpCR1d0N1BtYWZoR0tWcTlORWsxaWNBSnRVaEFDTEdoUjNmS1ZJTW5vaFpVSzZTYkxzVnNIWWgyV0gyOUU5TTlUREpMOUpqR1U4NEljMXp6TGU0dDE3NF83R3Zydw?oc=5",
+  "title_cn": "“一箭双星”！“汉产”快舟一号甲火箭发射成功",
+  "date": "2026-12-28",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "gov.cn",
+  "source_cn": "中国政府网",
+  "source_en": "State Council",
+  "source_tier": 0,
+  "title_en": "Kuaizhou-1A Rocket Successfully Launches Two Satellites from Wuhan",
+  "summary_en": "The Kuaizhou-1A launch vehicle, manufactured in Wuhan, Hubei Province, successfully executed a dual-satellite deployment mission. The event highlights the capabilities of local aerospace manufacturing and launch operations under the commercial space sector.",
+  "companies": []
+ },
+ {
+  "id": "22c50bbbd74b1ec6",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cUtCSzdXMzZnWElITXU5U0ZBLWgxMUY4Z2E2aG95aDEtVndUaEVITXZlRGJ4S1VDTlRDVFBwYlV6OHNldXVveF9SZHRBbGpDZHlabFpuREJEWHNVb1hUWG1DZFZESVBqUDd5QkhfeHJLeVdjamlLakFQTGhfdw?oc=5",
+  "title_cn": "强生创新制药中国区总裁Cherry Huang：中国医药站在新起点，要以突破性创新为新标杆",
+  "date": "2026-12-28",
+  "sector": "Biotech",
+  "news_type": "Corporate",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Johnson & Johnson Innovative Medicine China President: China Pharma at a New Starting Point, Aiming for Breakthrough Innovation",
+  "summary_en": "Cherry Huang, President of Johnson & Johnson Innovative Medicine in China, stated that the Chinese pharmaceutical industry is at a new starting point and should aim for breakthrough innovation as a new benchmark. The article presents her perspective on the strategic direction for pharma innovation in China.",
+  "companies": [
+   "Johnson & Johnson"
+  ]
+ },
+ {
+  "id": "6fe27e7fd2eb9b54",
+  "url": "https://pandaily.com/new-unigroup-3d-near-memory-gpgpu-chip-powered-on-tianjin",
+  "title_cn": "新紫光称旗下芯片子公司3D近存算GPGPU在天津点亮",
+  "date": "2026-12-28",
+  "sector": "Semiconductors",
+  "news_type": "Breakthrough",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "New Unigroup Says Chip Subsidiary's 3D Near-Memory GPGPU Powered On in Tianjin",
+  "summary_en": "New Unigroup announced that its chip subsidiary successfully powered on a 3D near-memory GPGPU in Tianjin on December 23. The architecture stacks DRAM directly above logic dies, avoiding the use of HBM3 or HBM4 technologies.",
+  "companies": [
+   "New Unigroup"
+  ]
+ },
+ {
+  "id": "426db0f6ef50d595",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WQWY0TGZUd2ZfMXR4MW9xWGJjdnhxM0dtQjhyWWRlbE1sbzZUdlRoRkIwOGxxNjVEemR1c1FSa24zbzJTMEFvaUQ4WlU4N0ZCbl9CTFhyRQ?oc=5",
+  "title_cn": "恭喜武汉！又一先进封装项目封顶，总投资250亿！",
+  "date": "2026-12-28",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "Wuhan Advanced Packaging Project Tops Out with 25 Billion RMB Investment",
+  "summary_en": "A new advanced semiconductor packaging project in Wuhan has reached the topping-out milestone. The facility represents a total investment of 25 billion RMB, signaling significant expansion in China's semiconductor packaging and testing infrastructure capabilities.",
+  "companies": []
+ },
+ {
+  "id": "cc8517b6fe0bcef2",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOU0pxbHpyejV1SERpa1dhYzZUN3NFNEp0WTh5LVNwdnNERXdyaWQybm9NNWhiTUd6WkhDTDdjMGZGR3NlbnNvcFVrTnlIaTRhZkE?oc=5",
+  "title_cn": "我国人工智能法草案今日提请审议",
+  "date": "2026-12-28",
+  "sector": "AI",
+  "news_type": "Policy",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "China's AI Law Draft Submitted for Review",
+  "summary_en": "The draft Artificial Intelligence Law of China was submitted for review today, as reported by Communication World. The text provides no further details on the law's content, scope, or specific regulatory measures.",
+  "companies": []
+ },
+ {
+  "id": "4c9994a808a80de1",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ra1pqcEg3YXctSFI4TXp5eWFfTjB3cmI1NFd5bThYOFhZTEplcmx5cVdMcWlBSU5hM3VNLUdHREQwMzFCcVR6SHlyeko5dEJqRnc?oc=5",
+  "title_cn": "盘点中国铁塔2026：一塔多用，从“通信塔”到“智能塔”",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "Reviewing China Tower 2026: From 'Communication Tower' to 'Smart Tower'",
+  "summary_en": "China Tower is transitioning its infrastructure from traditional communication towers to multi-purpose smart towers in 2026. The strategy emphasizes 'one tower, multiple uses,' integrating additional capabilities beyond standard telecommunications services.",
+  "companies": [
+   "China Tower"
+  ]
+ },
+ {
+  "id": "6a55531b59f4bff1",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95TEJFRFFhUGIxcGxrdDVwUEdsY1NZcEUtR1lNaFNXQUJlVDd2ZUFwRTFkT1h1NHZDUElJWDQ2czc0LWdKcDZTZlBzTXVjbkxTNXc?oc=5",
+  "title_cn": "110亿！国家数据集团成立5家新公司",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "11 Billion Yuan: National Data Group Establishes Five New Companies",
+  "summary_en": "National Data Group has established five new companies with a total investment of 11 billion yuan. This corporate expansion indicates strategic growth in data infrastructure and services.",
+  "companies": [
+   "National Data Group"
+  ]
+ },
+ {
+  "id": "b86c8281a269604b",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JcWdRdlVSNU9kaE5tNW5aaEFPUmcxekZjQXpyb3FNaUR1eTdTNFJBQm9pWTZEMHRBUno4T3gycm9SeHg1Ymh6bFBKM0J5QTZBS3c?oc=5",
+  "title_cn": "时空道宇星座一期正式收官！开启规模化应用",
+  "date": "2026-12-28",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "SpaceTimes Constellation Phase I Completes, Entering Scale Application",
+  "summary_en": "SpaceTimes (Shikong Daoyu) has officially completed the first phase of its satellite constellation. This milestone marks the transition from deployment to scaled operational applications for the private Chinese space company.",
+  "companies": [
+   "SpaceTimes"
+  ]
+ },
+ {
+  "id": "b460d10bfc41fba9",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83alZsbXlZSlg3Z3FsS2IxaWhzbERLcVRvSnJmZUdpZkRuby1TcEk2RFZQMS1LNmNfVmc1dmtOWFhrclFpZm1TSzVpWmdaUTdUZEE?oc=5",
+  "title_cn": "中国信通院程彤彤：数据智能服务正从“平台能力建设”迈向“持续交付价值”",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "cww.net.cn",
+  "source_cn": "通信世界网",
+  "source_en": "Communication World",
+  "source_tier": 2,
+  "title_en": "CAICT: Data Intelligence Services Shift from Platform Capability Building to Continuous Value Delivery",
+  "summary_en": "Cheng Tongtong of the China Academy of Information and Communications Technology (CAICT) stated that data intelligence services are transitioning from a focus on building platform capabilities to delivering continuous value. The text provides no specific technical details, company names, or numerical data beyond this strategic observation.",
+  "companies": [
+   "China Academy of Information and Communications Technology"
+  ]
+ },
+ {
+  "id": "675e429f88da029b",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fM3A2M292ZnZwRTRrZzUwYVVBMFV5WWxvQWplUWFzS1FDY0pnWlJxWWJSaTRlS2FxVVRsSkp3Ym9ma2hsdEtTNEEwWTNiUWlDMXc?oc=5",
+  "title_cn": "一图看懂中国电信2027年工作会议",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Visual Guide to China Telecom's 2027 Work Conference",
+  "summary_en": "China Telecom is preparing for its 2027 work conference, which outlines strategic priorities and operational goals for the coming year. The article provides a visual summary of the meeting's key points, focusing on corporate strategy and deployment plans.",
+  "companies": [
+   "China Telecom"
+  ]
+ },
+ {
+  "id": "8fc146796c536044",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YcDMxYkxwUmgyc0VFMENzMmV5REhGanRaZ3FObFQwb1lvTUh6NHNoQk5ZY0gyZ0I3cElTWU53QXZhQl9RWU1xelFzRHlUdE1HN0E?oc=5",
+  "title_cn": "盘点U6GHz 2026：共识落地，产业成势",
+  "date": "2026-12-28",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Review of U6GHz in 2026: Consensus Achieved, Industry Momentum Built",
+  "summary_en": "The article reviews the development of Ultra-6 GHz spectrum (U6GHz) in 2026, noting that industry consensus has been reached and industrial momentum is building. It highlights the maturation of ecosystem cooperation and standardization efforts surrounding this frequency band for future wireless communications.",
+  "companies": []
+ },
+ {
+  "id": "e3856f485c06d8f6",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfNUJYTGh3WG5GalRCQUUzQ2dFcklxWV9uSTZCcDIwYWJNdmdMenlvOURTNGZwWlJrd0FWamp5YTJubEtuanlBUDRhUk9iWUhYOUE?oc=5",
+  "title_cn": "赋同量子中标北理工量子激光雷达项目 内置国耀量子模块",
+  "date": "2026-12-28",
+  "sector": "Quantum",
+  "news_type": "Product",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Futong Quantum Wins BIT Quantum LiDAR Project with Guoyao Quantum Module",
+  "summary_en": "Futong Quantum has won a contract for the Beijing Institute of Technology's quantum LiDAR project. The system incorporates modules from Guoyao Quantum.",
+  "companies": [
+   "Futong Quantum",
+   "Guoyao Quantum",
+   "Beijing Institute of Technology"
+  ]
+ },
+ {
+  "id": "170aff9f2530013d",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYVZ4Z3lmc2lfVEsta0stQVJGZE5fTzRHWEpTbU9hYk5FUU5IVEszMldPLWZaOFg4b2xWVUNNVm1GRWtneFB0MFA3aFpyY1Rn?oc=5",
+  "title_cn": "一家毛利率只有18.6%的AI芯片公司，要上市了",
+  "date": "2026-12-28",
+  "sector": "Semiconductors",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "An AI Chip Company with Only 18.6% Gross Margin is Going Public",
+  "summary_en": "A Chinese artificial intelligence chip company, currently reporting a gross margin of 18.6%, is preparing for an initial public offering (IPO). The specific name of the company and the target exchange are not provided in the source text.",
+  "companies": []
+ },
+ {
+  "id": "2c62fd93084de4a3",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzc5RldrT0JSWl8xcUNRa1VxRktPVkJiMTl6QnpRZklhX01qd1AzUmlCTGJ6ZzU1Y1Z4SHQzX3NEXzhES2FlTk5NUEF4eGtjeWhrUF9BcmVxZWNpMGtPZTNaMXNlSjh2LWhzUVVtZ0E0SUNLeWdLczlnTW4xR1d0dG5EMUM0RTVXaW1Qdw?oc=5",
+  "title_cn": "量子科技热门股12分钟封涨停，走出9天5板",
+  "date": "2026-12-28",
+  "sector": "Quantum",
+  "news_type": "Capital",
+  "source_domain": "21jingji.com",
+  "source_cn": "21世纪经济报道",
+  "source_en": "21st Century Business Herald",
+  "source_tier": 1,
+  "title_en": "Quantum Technology Stocks Hit Daily Limit, Showing Strong Market Momentum",
+  "summary_en": "Chinese stocks in the quantum technology sector experienced significant trading activity, with popular shares hitting the daily price limit within 12 minutes. The trend reflects a pattern of five limit-ups over nine days, indicating strong investor interest and market momentum in this specific technological niche.",
+  "companies": []
+ },
+ {
+  "id": "f6554ae46f0dabf0",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mWHFXSVFLSkJOQXBnaTNacFFGLU5GM2FLZGpWanBtcjB4NzV2OVpYNmU0M3psbDJBSTBLZXI1YzFfSG5nN24tSFZ1QV9IZ1d4OTZVejlKVi0xZlhOSWlSRg?oc=5",
+  "title_cn": "12年创业、72颗卫星，中国版“铱星”完成一期组网",
+  "date": "2026-12-27",
+  "sector": "Space",
+  "news_type": "Breakthrough",
+  "source_domain": "thepaper.cn",
+  "source_cn": "澎湃新闻",
+  "source_en": "The Paper",
+  "source_tier": 1,
+  "title_en": "China's 'Iridium' Completes Phase I Satellite Constellation After 12 Years",
+  "summary_en": "A Chinese private space venture has completed the first phase of its satellite constellation deployment, launching a total of 72 satellites over a 12-year period. The project is described as China's equivalent to the US-based Iridium network, marking a significant milestone in the country's commercial low-earth orbit infrastructure.",
+  "companies": []
+ },
+ {
+  "id": "d8e4accf9b855824",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hT3Z5QmprVGhsdksxZ3pUYkE2aG1udzdyZUdxbmxwNHI2Qkh0Ukx0dlpCUV91VkRNVzdiQkdSbVREYUpBUE05QVRQSTYwQmNOS1Q4?oc=5",
+  "title_cn": "东方航天港集团与中国航天基金会签署战略合作协议",
+  "date": "2026-12-27",
+  "sector": "Space",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Oriental Aerospace Port Group Signs Strategic Cooperation Agreement with China Space Foundation",
+  "summary_en": "Oriental Aerospace Port Group and the China Space Foundation have signed a strategic cooperation agreement. The text provides no further details on the scope, key numbers, or specific operational outcomes of this partnership.",
+  "companies": [
+   "Oriental Aerospace Port Group",
+   "China Space Foundation"
+  ]
+ },
+ {
+  "id": "330c17b782ac2e87",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sOXJuSFB2dTJoNTR5ZEx3MzJBYk1FU1p2UUUtQVlJWUk3LTU3Ylp2c0V4U2V3RzBwVEc4VzMxYXlNMkU0R0kzSEdyMkxOWmR6WFZF?oc=5",
+  "title_cn": "时空道宇星座一期72星满编，中国版“铱星”组网收官",
+  "date": "2026-12-27",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Geespace Phase I Constellation Reaches Full 72-Satellite Capacity, Completing China's 'Iridium' Network",
+  "summary_en": "Geespace (Shikong Daoyu) has completed the deployment of its Phase I constellation with a full complement of 72 satellites. This milestone marks the completion of the network architecture, positioning it as China's equivalent to the Iridium satellite communications system.",
+  "companies": [
+   "Geespace"
+  ]
+ },
+ {
   "id": "ee7dd46c24dc6cae",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ycE10NE03bjVfRDVQdTJ4X3MwQ1RuYXQ3bXBnR3F5VjYtclZIYXJQN2ZKcVd4VHZPX2xock1SME9RWFFHSmRhZHpkVXlEN2pZeG5aYVlCS3dfc1E3MjlHcl83U0ZJYUx0VlJSSmJlbWc?oc=5",
   "title_cn": "捷龙三号火箭成功发射吉利星座07组卫星",
@@ -17,6 +441,173 @@
   ]
  },
  {
+  "id": "e933186ef4e67380",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZN3dCS2poMGpoamVjUmh6Ujdzb01Ea2k3d2pmYUt1akd0c2lZMzJmWi16aGdzQmRnTEM0Ti1mTW5tUGhrb3M3XzhrbGZ2NVZtWm5XMm9zekdCeHlrVnREM1dJTllGMXFLRXVmYVFWeG4?oc=5",
+  "title_cn": "一期组网收官，中国版“铱星”进入商用新阶段",
+  "date": "2026-12-27",
+  "sector": "Space",
+  "news_type": "Product",
+  "source_domain": "stdaily.com",
+  "source_cn": "中国科技网",
+  "source_en": "Science and Technology Daily",
+  "source_tier": 1,
+  "title_en": "Phase I Network Completion Marks New Commercial Stage for China's 'Iridium'",
+  "summary_en": "China has completed the first phase of its satellite constellation network, marking a transition to commercial operations. This milestone signifies the maturation of the country's low-Earth orbit satellite infrastructure.",
+  "companies": []
+ },
+ {
+  "id": "d6490d1847c9f00f",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+  "title_cn": "",
+  "date": "2026-12-27",
+  "sector": "Digital Connectivity",
+  "news_type": "Corporate",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+  "summary_en": "Hackers using AI tools targeted corporate payment systems linking businesses to Chinese banks, resulting in millions of yuan in losses for at least one company. The attack affected settlement accounts involving more than 50 third-party payment providers, raising security concerns over the integration between corporate software and banking infrastructure.",
+  "companies": [
+   "Caixin"
+  ]
+ },
+ {
+  "id": "6dc827a654b73200",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YMnJMWElicEFSY2FtMV9GaFZhSFAzXy0wRExBOVRUSkJaT1YyUTZTYy1NSW1YSWkyaE1zSk5vTzZFUjNNYXUtWmFEOUNyY2ZOZklybQ?oc=5",
+  "title_cn": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+  "date": "2026-12-27",
+  "sector": "AI",
+  "news_type": "Breakthrough",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Claude Code Creator: Multi-Agent Systems Show No Emergence, RAG Inferior to Raw Text",
+  "summary_en": "The creator of Claude Code argues that multi-agent systems have not demonstrated emergent capabilities and that Retrieval-Augmented Generation (RAG) is inferior to processing raw text directly. The report highlights a trend where leading AI frameworks are removing 'harness' components in favor of simpler architectures.",
+  "companies": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": "995b8b8706c40c2d",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUaDFwTFd4RkhpOTNZUk1oaXFndUNaUTdfZVMxSTVlQU1lc2NEZlZITU1hTnN6a3huckNhZ1laTk1ZTHpWa05ha2JqS2RjXzRUNEc4Ng?oc=5",
+  "title_cn": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+  "date": "2026-12-27",
+  "sector": "Biotech",
+  "news_type": "Breakthrough",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Kidney Disease Research Directions Explored by Chinese Pharma Firms Exposed by Claude",
+  "summary_en": "The article discusses kidney disease research directions currently being explored by Chinese pharmaceutical companies, as highlighted or 'exposed' by the AI model Claude. The provided text is extremely brief and lacks specific details regarding particular companies, clinical trials, funding amounts, or specific technological breakthroughs.",
+  "companies": []
+ },
+ {
+  "id": "ecc5c9d88c907955",
+  "url": "https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation",
+  "title_cn": "宏芯电子单位、浙江实验室及合作伙伴计划构建联动空间AI星座",
+  "date": "2026-12-27",
+  "sector": "Space",
+  "news_type": "Corporate",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Hongxin Electronics, Zhejiang Lab Partner on Linked Space AI Constellations",
+  "summary_en": "Hongxin Electronics' computing unit, an Xiamen-based satellite company, and Zhejiang Lab have agreed to link two space computing constellations and develop 11 satellites. The collaboration aims to integrate space-based AI capabilities through this coordinated satellite deployment.",
+  "companies": [
+   "Hongxin Electronics",
+   "Zhejiang Lab"
+  ]
+ },
+ {
+  "id": "21419e641417a2a1",
+  "url": "https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry",
+  "title_cn": "腾讯云发布融合模型、MCP和Agent网关的AI网关",
+  "date": "2026-12-27",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways",
+  "summary_en": "Tencent Cloud has launched a new AI Gateway designed for enterprise use. The platform integrates model gateways, MCP (Model Context Protocol) gateways, and agent gateways into a single solution. It also includes an AI Registry to manage enterprise models, tools, and agents.",
+  "companies": [
+   "Tencent Cloud"
+  ]
+ },
+ {
+  "id": "03f9431165d35697",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84RXdLbmNKZ2lhNHEySE5reG1CTklDTk5BcmtteURZQXNFYVRMS1dUQzR0TkIxWGE1QW15TUQ2RkFmVTFSR0xr?oc=5",
+  "title_cn": "集微咨询发布《2026年晶体振荡器行业研究报告》 全球市场2031年规模将达73.82亿美元",
+  "date": "2026-12-27",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "ijiwei.com",
+  "source_cn": "爱集微",
+  "source_en": "JW Insights",
+  "source_tier": 2,
+  "title_en": "Jiwei Consulting Releases 2026 Crystal Oscillator Industry Report: Global Market to Reach $7.382 Billion by 2031",
+  "summary_en": "Jiwei Consulting published a report on the crystal oscillator industry, forecasting the global market size will reach $7.382 billion by 2031. The text provides no further details on specific Chinese companies, technological breakthroughs, or policy impacts.",
+  "companies": [
+   "Jiwei Consulting"
+  ]
+ },
+ {
+  "id": "1c94dfe7e60ab9e7",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VaXZCalQwVDlXeVlwWWlpUmpGU0FRU2o2OWM2YzJEd2I1UzBEcDJvNnB0a3l0WDRFaG56eUljSUZ6UkxxMnBz?oc=5",
+  "title_cn": "2.5D封装的“协同战场”：华天先进与设备商、材料商的联合研发模式",
+  "date": "2026-12-27",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "ijiwei.com",
+  "source_cn": "爱集微",
+  "source_en": "JW Insights",
+  "source_tier": 2,
+  "title_en": "The 'Collaborative Battlefield' of 2.5D Packaging: Hua Tian Advanced's Joint R&D Model with Equipment and Material Suppliers",
+  "summary_en": "Hua Tian Advanced discusses its collaborative research and development model for 2.5D packaging, involving joint efforts with equipment manufacturers and material suppliers. The article highlights the industry trend towards cooperation across the supply chain to advance packaging technologies.",
+  "companies": [
+   "Hua Tian Advanced"
+  ]
+ },
+ {
+  "id": "c7b43530ec560d2e",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KNTVMbGFFTVNlQVozT0ZXVFdrTi1CemJwU21PaFhxSV9yVXlGVGRhakRWODktQ2tCNWY0dFNDTnpQV3Nvci1n?oc=5",
+  "title_cn": "长园集团拟受让长园共创1.7%股权并增资4亿元，后者将成全资子公司",
+  "date": "2026-12-27",
+  "sector": "Green Tech",
+  "news_type": "Corporate",
+  "source_domain": "ijiwei.com",
+  "source_cn": "爱集微",
+  "source_en": "JW Insights",
+  "source_tier": 2,
+  "title_en": "Changyuan Group to Acquire Stake and Inject Capital into Changyuan Co-Creation",
+  "summary_en": "Changyuan Group plans to acquire a 1.7% equity stake in Changyuan Co-Creation and inject 400 million RMB in capital, making the latter its wholly-owned subsidiary.",
+  "companies": [
+   "Changyuan Group"
+  ]
+ },
+ {
+  "id": "8021babef5ddd4b7",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YWXNHZGpDVUpZQ3ZqZGtJWDVHNW5aNzYxeEF0b29tTEtHbHFkWVE0c1VJNTBqSHE4T1JBay1vdUFONHU5YWhMbHJ5YXcybk80VklFSENpZDllTTQ?oc=5",
+  "title_cn": "从“产业转移”到“能力耦合”：新一代智能制造与龙粤合作的战略新接口——专访中国工业经济联合会副会长兼秘书长熊梦",
+  "date": "2026-12-27",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "cinn.cn",
+  "source_cn": "中国工业新闻网",
+  "source_en": "China Industry News",
+  "source_tier": 1,
+  "title_en": "From 'Industrial Transfer' to 'Capability Coupling': Strategic New Interface for Next-Gen Smart Manufacturing and Long-Yue Cooperation - Interview with Xiong Meng",
+  "summary_en": "The article features an interview with Xiong Meng, Vice President of the China Federation of Industrial Economics. It discusses the strategic shift from simple industrial transfer to 'capability coupling' in next-generation smart manufacturing, specifically focusing on cooperation between Liaoning (Long) and Guangdong (Yue). The text outlines a high-level strategic framework for regional collaboration but lacks specific technical details, company names, or concrete product launches.",
+  "companies": [
+   "China Federation of Industrial Economics"
+  ]
+ },
+ {
   "id": "dfcbf4c3557ed7ba",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KWTFPd3ViZW94LWYzMlFqUVZ4eXBnWGh2LVlQNmpGejdwcklrbEJ3dGZKZ0VSOUdTY3VPcjBDbkFMemNjOWltNlYzdVBfazdOQWRDZ1ltRk9jdU83YkJpSXVB?oc=5",
   "title_cn": "火线评论｜[回眸与展望] 智能车扬帆出海 本地化征途漫漫",
@@ -30,6 +621,72 @@
   "title_en": "Commentary: Smart Vehicles Set Sail Overseas, Localization Journey Remains Long",
   "summary_en": "Caixin commentary discusses the expansion of Chinese smart vehicles into overseas markets. It highlights that while exports are growing, achieving deep localization remains a significant challenge for Chinese automakers.",
   "companies": []
+ },
+ {
+  "id": "ebd153aaed63c18c",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwQm9wUmZ1Q2hNR3lBc2ljLTVtYXdRaTRSWFc4djFGWjU3bHlYeEhDa0wxanZlUTN6N0hHTkcyM0hybmQ2YUlRZ1JLMmxleFZsc3REWXg5c0djQ3owWmo1Nkdn?oc=5",
+  "title_cn": "火线评论｜[回眸与展望] 高歌猛进创新药 制度短板需补齐",
+  "date": "2026-12-27",
+  "sector": "Biotech",
+  "news_type": "Policy",
+  "source_domain": "caixin.com",
+  "source_cn": "财新",
+  "source_en": "Caixin",
+  "source_tier": 1,
+  "title_en": "Commentary: Innovative Drugs Surge, Institutional Shortfalls Need Filling",
+  "summary_en": "A Caixin commentary reflects on the rapid growth of China's innovative drug sector in 2026. The piece argues that while industry progress is strong, systemic institutional deficiencies remain a critical bottleneck requiring policy attention and remediation to sustain long-term development.",
+  "companies": []
+ },
+ {
+  "id": "eada212ded06ea6c",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUSmZReXpnYi1qRVFaeUFscG5PYlhFeTAxQzVDS0U0Mi1qRGRZR2ZiQzZubXBWVnR6UERVaV9uM1BzNk5hSjE5OXRieHFRTjA?oc=5",
+  "title_cn": "时空道宇星座一期正式收官！开启卫星物联网运营新阶段",
+  "date": "2026-12-27",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "SpaceTime Digital Phase I Constellation Completed, Entering New Stage of Satellite IoT Operations",
+  "summary_en": "SpaceTime Digital has completed the first phase of its satellite constellation. This milestone marks the transition into a new operational stage focused on satellite Internet of Things (IoT) services. The completion signifies the deployment readiness for the initial batch of satellites in their network.",
+  "companies": [
+   "SpaceTime Digital"
+  ]
+ },
+ {
+  "id": "2f6f1cc8e8a7aee9",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UQThLZU02REt6Rmk5NGhNU1NqWE1LT2VxZ0JEVlJ5a29DM1FUb1BIU2t3VTVSWGs4SW5QZHVmeDJVRHpucDdtM0tNajcxOUtfYUJlblhBYU9FczktWkpjbQ?oc=5",
+  "title_cn": "灵通机器人完成近亿元Pre-A轮融资",
+  "date": "2026-12-27",
+  "sector": "Robotics",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Lingtong Robotics Closes Nearly 100 Million Yuan Pre-Series A Financing",
+  "summary_en": "Lingtong Robotics has closed a Pre-Series A funding round valued at nearly 100 million yuan. The source text provides no further details regarding the company's specific products, investors, or strategic use of funds.",
+  "companies": [
+   "Lingtong Robotics"
+  ]
+ },
+ {
+  "id": "600ffa8c7e30829b",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94YjBsYTFzMHRZOFJsT3Vqam9nVTdOdTlrWm1IVjRhRmFjRmkybkxtSU1Cbmo5ZE5JOXYzVnBsSTQ1ZzRWT182dTBwUEhpU1dyNHlLcVU4YkV1bmRjSVc2ZUdxdmZ2Q1lXVUVWczhRTUJmeUJL?oc=5",
+  "title_cn": "璇相科技创始人兼首席执行官许渊：以光芯片推动量子计算从实验室走向应用场",
+  "date": "2026-12-26",
+  "sector": "Quantum",
+  "news_type": "Corporate",
+  "source_domain": "news.cn",
+  "source_cn": "新华网",
+  "source_en": "Xinhua",
+  "source_tier": 1,
+  "title_en": "Xuanxiang Tech CEO: Using Photonic Chips to Advance Quantum Computing from Lab to Application",
+  "summary_en": "Xu Yuan, founder and CEO of Xuanxiang Technology, discussed strategies for utilizing photonic chips to transition quantum computing capabilities from laboratory research to practical application scenarios. The report highlights the company's focus on optical technology in the quantum sector.",
+  "companies": [
+   "Xuanxiang Technology"
+  ]
  },
  {
   "id": "ae9a0cf9b43e16e1",
@@ -175,6 +832,23 @@
   "summary_en": "Ant Group's inclusionAI team has open-sourced Ling-3.3-flash under an MIT license. It is a native multimodal Mixture of Experts (MoE) model with 560 billion total parameters and 25 billion active parameters per forward pass. The model supports a context window of 1 million tokens.",
   "companies": [
    "Ant Group"
+  ]
+ },
+ {
+  "id": "d31c231e980841bd",
+  "url": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+  "title_cn": "ACE Robotics 发布基于双脑架构的小满、小芯、小图机器人",
+  "date": "2026-12-26",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "pandaily.com",
+  "source_cn": "Pandaily",
+  "source_en": "Pandaily",
+  "source_tier": 2,
+  "title_en": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+  "summary_en": "ACE Robotics unveiled three robots named XiaoMan, XiaoXin, and XiaoTu. These units are designed for on-demand retail, hotel laundry, and open-environment operations. The robots utilize a dual-brain architecture trained with a general model and the Kairos 3.2 world model.",
+  "companies": [
+   "ACE Robotics"
   ]
  },
  {
@@ -344,6 +1018,23 @@
   "summary_en": "Beijing Mobile announced it will disable the reception of incoming international calls and SMS for its users. The service can be reactivated upon individual request. This operational change affects telecom services in Beijing.",
   "companies": [
    "China Mobile"
+  ]
+ },
+ {
+  "id": "22d87e26669312f6",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LbDB5OF8tUlNDNl9wLUs5d2RINk5Cb0lSTUtkTTlHVjZSdWhsbDZFZkZXczRqNjFsUTVGY1N2ODY4RVBJanVDYnNENUZWQQ?oc=5",
+  "title_cn": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发",
+  "date": "2026-12-26",
+  "sector": "Robotics",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Beihang Team Develops Full Tilt-rotor eVTOL, Targets Joby Aviation; Secures Another Tens of Millions in Funding in Half a Year",
+  "summary_en": "A team affiliated with Beihang University is developing a full tilt-rotor electric vertical takeoff and landing (eVTOL) aircraft, positioning it as a competitor to Joby Aviation. The company secured tens of millions in funding within the first half-year of its operations.",
+  "companies": [
+   "Beihang University"
   ]
  },
  {
@@ -610,6 +1301,74 @@
   ]
  },
  {
+  "id": "383fbec1fdbf8a0f",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HN3Ywc2Y1RTNaM3A0RXYzbk9vNnZtZUdRWnBoRGgwTTQtN0Q5SDNkQkdpMGNYek0yTE5DYzFycWdjaEE?oc=5",
+  "title_cn": "“智眸星座” 发射计划启动，天卫科技启动上市计划",
+  "date": "2026-12-25",
+  "sector": "Space",
+  "news_type": "Capital",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Skyguard Technology Launches 'Zhimou Constellation' and IPO Plans",
+  "summary_en": "Skyguard Technology has initiated the launch plan for its 'Zhimou Constellation' satellite network. Concurrently, the company has started its initial public offering (IPO) process to raise capital.",
+  "companies": [
+   "Skyguard Technology"
+  ]
+ },
+ {
+  "id": "6612a2ae4b4fa796",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9EV0RrVV9pbFY4Q2MwUWZsMXNzWm1OdHZlTlJFUDlMMjJkZ3M5N25MQTNVWURqc2RBN3dCSHIweElOR2c?oc=5",
+  "title_cn": "创投新一线 | 原航天一院总师创立的商业航天公司获融资",
+  "date": "2026-12-25",
+  "sector": "Space",
+  "news_type": "Capital",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Commercial Space Company Founded by Former Chief Designer of CASC First Academy Secures Funding",
+  "summary_en": "A commercial space company established by a former chief designer from the First Academy of the China Aerospace Science and Technology Corporation (CASC) has secured financing. The article highlights the involvement of leadership with deep ties to China's state-run aerospace sector, indicating continued investment in private entities connected to national defense and space infrastructure.",
+  "companies": [
+   "CASC"
+  ]
+ },
+ {
+  "id": "5c919f0b6f338f5c",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2dkU1V1J3REUwczJtd0MxU1c3ckRUMUpKRVA2ZkktOWkwOU8yamRidlBJYVFzRkpQUmFsRzNPV3EzRXh4SFRPQ1FvdzJNQUJxSGI0?oc=5",
+  "title_cn": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
+  "date": "2026-12-25",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "XPeng Robotics Accelerates Mass Production, Expanding R&D Team to Over 1,000 by 2027",
+  "summary_en": "XPeng Robotics is scaling up its workforce in preparation for mass production. The company plans to expand its research and development team to more than 1,000 employees by 2027, signaling a significant investment in talent to support the commercialization of its humanoid robots.",
+  "companies": [
+   "XPeng Robotics"
+  ]
+ },
+ {
+  "id": "96ddb5f11b4cc0e5",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwNFd5NE9OSlhXOEdja050Z3FyQWxad3dxZUs2ZS1uMFdQNmpScEtsR1VVZmNCcHhDd1l6NUFmZTh4N0FFcmtYU1Z0UmJoRC1ta1FV?oc=5",
+  "title_cn": "曹操出行取得天津市智能网联汽车道路测试牌照",
+  "date": "2026-12-25",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "taibo.cn",
+  "source_cn": "泰伯网",
+  "source_en": "Taibo",
+  "source_tier": 2,
+  "title_en": "Cao Cao Mobility Obtains Intelligent Connected Vehicle Road Test License in Tianjin",
+  "summary_en": "Cao Cao Mobility has obtained a road test license for intelligent connected vehicles in Tianjin. This authorization permits the company to conduct autonomous driving tests on public roads within the city, marking a step in its deployment of self-driving technologies.",
+  "companies": [
+   "Cao Cao Mobility"
+  ]
+ },
+ {
   "id": "f1c1f6019301d086",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sejVLT3ZpYlQyR25xcHpPX2cwN1BhTXZyQnROc3VaX3AwYXd3ZTg2dUxodG95bUNTT2tqQ05EZzZmTXRadzhlQXlwTXB2emNwUUlxRVUtNmlRVjVRVFUxNHQ0blJmdHUteDBtajdPclE?oc=5",
   "title_cn": "长二丙火箭成功发射遥感五十一号01-03星",
@@ -639,6 +1398,23 @@
   "summary_en": "Wu Yonghui, former head of AI at ByteDance, has left the company and is now in the United States. His departure follows a leadership reshuffle earlier this month that significantly reduced his decision-making authority. Sources indicate senior management dissatisfaction with the progress of ByteDance's foundation models.",
   "companies": [
    "ByteDance"
+  ]
+ },
+ {
+  "id": "4de107c2267e5493",
+  "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+  "title_cn": "腾讯重组混元AI团队，据称处于“生死战”中",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "scmp.com",
+  "source_cn": "南华早报",
+  "source_en": "SCMP",
+  "source_tier": 1,
+  "title_en": "Tencent restructures Hunyuan AI team amid 'life and death' race",
+  "summary_en": "Tencent Holdings has restructured its Hunyuan artificial intelligence team to better compete in the global and domestic AI race. A source denied rumors of mass layoffs, specifically refuting claims that 40 percent of the team was cut. The restructuring involved organizational changes but did not result in significant staff reductions.",
+  "companies": [
+   "Tencent"
   ]
  },
  {
@@ -674,6 +1450,40 @@
   "companies": [
    "Tencent Cloud",
    "MiniMax"
+  ]
+ },
+ {
+  "id": "b9c4df8382cce7d3",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IT2hwSnUyLXVlLU5GRU9JSXdBcFM3ZDAwOE9HXzZIQkhYRENrMVRKRlhwaDNhTkRJemhLb1lkQWpUMmc0Z2Z6REJRRWdFMnZhN09NOQ?oc=5",
+  "title_cn": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Unicom Launches Digital Employee for Corporate Security",
+  "summary_en": "China Unicom has launched a digital employee focused on corporate security. The initiative aims to provide specialized AI-driven assistance tailored to the security needs of Chinese enterprises.",
+  "companies": [
+   "China Unicom"
+  ]
+ },
+ {
+  "id": "4bf737fc67658179",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NOFlXbWdRVHN6Mm5aNU91YmNvYTBNWGNJYnhRczFHT25BVGVpSHpOSHh0anNzYjZJSWV4N3Jsa19pUkd1MUR4WXFoWkN1QzZFMlJCMw?oc=5",
+  "title_cn": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Tencent Cloud Releases New AI Gateway Version, Extending Cloud-Native Governance to the Agent Era",
+  "summary_en": "Tencent Cloud has released a new version of its AI gateway. This update extends cloud-native service governance capabilities into the era of AI agents, aiming to manage and optimize agent-based workflows within its infrastructure.",
+  "companies": [
+   "Tencent Cloud"
   ]
  },
  {
@@ -726,6 +1536,23 @@
   "companies": [
    "PharmCube",
    "ByDrug"
+  ]
+ },
+ {
+  "id": "93c3fef71e99763d",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GNHlQeXh3dXFHRE1IcXR1MXM4WlpiSDFTaFdlc19WLXZOMjM4cGN0SVdmR3p4STNBM0sxTklzQmVHa0ZmdERrX1hDNnJqSEFKTjVJRzJKTUpsLUVyd0hRV21IeVZGZTRaQ1Y5WjlrWUtlTEl1T1ZPb3ZkdjRkQQ?oc=5",
+  "title_cn": "聚焦三大临床场景，原研司美格鲁肽循证版图再扩展",
+  "date": "2026-12-25",
+  "sector": "Biotech",
+  "news_type": "Product",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "Focus on Three Clinical Scenarios: Original Semaglutide Evidence Base Expands",
+  "summary_en": "The article discusses the expansion of the evidence base for original semaglutide, focusing on three specific clinical scenarios. It highlights ByDrug's coverage of these developments in the pharmaceutical sector.",
+  "companies": [
+   "Novo Nordisk"
   ]
  },
  {
@@ -1188,23 +2015,6 @@
   ]
  },
  {
-  "id": "74578e4fe493febe",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUENKb2wtYlJoV1NGMVg1V0IxVGotTVJ5X0hXTU5JYlBuajJHd1ZOSHR6czBSTHVVeEc1a0RQWTltRDI0MFdyZUpYeFdjQTdOTGc?oc=5",
-  "title_cn": "中国电信召开2027年度工作会",
-  "date": "2026-12-25",
-  "sector": "Digital Connectivity",
-  "news_type": "Corporate",
-  "source_domain": "c114.com.cn",
-  "source_cn": "C114通信网",
-  "source_en": "C114",
-  "source_tier": 2,
-  "title_en": "China Telecom Holds 2027 Annual Work Conference",
-  "summary_en": "China Telecom convened its annual work conference to outline operational strategies and objectives for the year 2027. The event focuses on internal planning, deployment schedules, and corporate directives for the telecommunications operator.",
-  "companies": [
-   "China Telecom"
-  ]
- },
- {
   "id": "aa2c8888058caac5",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VHB6blRIamJuaDEyWEUteXVNaUNVaVRGTkxrSklzR2haVlB5OXRiVTIzZVJGMFVLajdJaTRjZkViR0tGd3dqNzN5UmhRQ09XUWxNdEZES2U1QQ?oc=5",
   "title_cn": "1.15亿元！中国移动网络云资源池八期工程分布式块存储集采公示，华为100%份额",
@@ -1223,6 +2033,40 @@
   ]
  },
  {
+  "id": "c264530bf356d992",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85Sll6aFI4S2JJOVoxVWVKSDI3S21JMXg1WkFaa0tXN2htdWtkTzNGbjgwc2Zscmlpekg3akFhWTlOQlJOUnNBWDAxRzE5NWxLTmc?oc=5",
+  "title_cn": "注册资本530亿！中移智算科技成立，张平宗任法定代表人",
+  "date": "2026-12-25",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "China Mobile Establishes AI Computing Technology Company with 53 Billion RMB Registered Capital",
+  "summary_en": "China Mobile has established a new subsidiary, China Mobile Intelligent Computing Technology Co., Ltd., with a registered capital of 53 billion RMB. Zhang Pingzong serves as the legal representative. This corporate move signals significant investment in AI infrastructure and computing capabilities by the state-owned telecom operator.",
+  "companies": [
+   "China Mobile"
+  ]
+ },
+ {
+  "id": "9c85203b4b095544",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11TTl0YU5UVXZwWnRldVZaNWRMT2VwMGg2NDk0dEVKaXY5TTFoUmtCNDliaUNnWVNLaFBPUThZTW0zZXZQeTBhUFJCUTZ1ZnEwMlk1c1NlLW1PYkNZ?oc=5",
+  "title_cn": "河北移动发布“好房子”标准 重塑燕赵家庭数智新生活",
+  "date": "2026-12-25",
+  "sector": "Digital Connectivity",
+  "news_type": "Product",
+  "source_domain": "c114.com.cn",
+  "source_cn": "C114通信网",
+  "source_en": "C114",
+  "source_tier": 2,
+  "title_en": "Hebei Mobile Releases 'Good House' Standard to Reshape Digital Home Life",
+  "summary_en": "Hebei Mobile has released a standard for 'good houses,' aiming to reshape digital and intelligent living in the region. The initiative focuses on home connectivity and smart services, aligning with broader telecommunications infrastructure improvements.",
+  "companies": [
+   "China Mobile Hebei"
+  ]
+ },
+ {
   "id": "390ddc79bdbbc54c",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11RmhNRjg0VU16UDgwMmZNWXhvQzJEQ0U5MldFQnB6Vjd6WW9EcHhYVVlfTV9WczdzYmF4VHlOZk0tTFY2OXNQOWZJNA?oc=5",
   "title_cn": "郭光灿院士团队孵化！首程控股布局量子计算，探索下一代计算范式",
@@ -1238,6 +2082,40 @@
   "companies": [
    "Shoucheng Holdings",
    "Guo Guangcan"
+  ]
+ },
+ {
+  "id": "519ef284eb858e0e",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05bzJCTnM0bmYwMTJzMkk5UTdIeEhwRkVwZWIyMHNEMGo1RU0wWHJvaFNxYlBHSTVtWUgzNnZXdTkwSndvZjdOZ1pxVTlpRlc0d3JZ?oc=5",
+  "title_cn": "雷鸟喊话“公关战”背后 AI眼镜2027年能否迎来行业爆发？",
+  "date": "2026-12-25",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Behind RayNeo's \"PR War\" Call: Can AI Glasses See an Industry Boom in 2027?",
+  "summary_en": "The article discusses industry dynamics and public relations strategies within the AI glasses sector, specifically referencing comments by RayNeo. It explores market expectations for a potential industry boom in 2027. The text is analytical and speculative regarding future trends rather than reporting on specific product launches or corporate financial events.",
+  "companies": [
+   "RayNeo"
+  ]
+ },
+ {
+  "id": "98da55a175117da7",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fb0kxRGMyZHl3VjBidmVQck0yZnRvVG45MHBFNUhFa0U5SXBoNTZVYnJ6dE4zM29RYXZTMWtzZnJlSDZyOS1lM0dSdGg4Zw?oc=5",
+  "title_cn": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发",
+  "date": "2026-12-25",
+  "sector": "Robotics",
+  "news_type": "Capital",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Aquatic Embodied AI Company Raises Tens of Millions in A+ Round, Bets on Ocean Physics AI",
+  "summary_en": "The company 'Shuiyu Embodied Intelligence' has completed a Series A+ funding round amounting to tens of millions of yuan. The investment backs its focus on ocean physics AI, indicating capital support for specialized embodied intelligence applications in marine environments.",
+  "companies": [
+   "Shuiyu Embodied Intelligence"
   ]
  },
  {
@@ -1314,6 +2192,23 @@
   "title_en": "Innovative Drug Index Rises 1.77% in a Month; Institutions Focus on Earnings Realization",
   "summary_en": "The innovative drug index rose by 1.77% over the past month. Financial institutions are closely monitoring how earnings realization impacts sector performance. No specific company events or capital activities were detailed in the source text.",
   "companies": []
+ },
+ {
+  "id": "e11dc4246a6b2813",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWndqcWJXWDdlNmdramdtV2txdlI5UW14R3VvdmhlWUc3NThsZjNpU05tNHdrS1hjSWIwcW1TOWhpYmRxMlZBQXZHR2JiYnFFc0VKbnh3ejJ4REVta2pUX0dpMzdnSHhiMEIwQVpzZ1JHLXBQOW1UdmszdkcxZVZqVGJ4WThmV2lOYjQ2aw?oc=5",
+  "title_cn": "21独家｜冲刺量产，小鹏机器人人才集结，明年研发团队破千人",
+  "date": "2026-12-25",
+  "sector": "Robotics",
+  "news_type": "Corporate",
+  "source_domain": "21jingji.com",
+  "source_cn": "21世纪经济报道",
+  "source_en": "21st Century Business Herald",
+  "source_tier": 1,
+  "title_en": "XPeng Motors Accelerates Robot Mass Production, R&D Team to Exceed 1,000 Next Year",
+  "summary_en": "XPeng Motors is accelerating the mass production of its humanoid robots. The company plans to expand its research and development team to over 1,000 employees next year as it consolidates talent for robot development.",
+  "companies": [
+   "XPeng"
+  ]
  },
  {
   "id": "6e3110e27a6254d1",
@@ -1896,6 +2791,38 @@
   ]
  },
  {
+  "id": "29602a8b8f8dfed4",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52TWRsazRlbXVRTWdYaVBXQklpZzhaMGhUUm05VEwxLXpWVGVMWmNPQVh6V2hMLXp1eEdPQzd0bmpCNHJQM2VPN08tQ3lqSkdqMTJLWVBnMA?oc=5",
+  "title_cn": "奕行智能CEO：不再是PPT，RISC-V云端算力已经跑在智算中心",
+  "date": "2026-12-24",
+  "sector": "Semiconductors",
+  "news_type": "Corporate",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "Yixing Intelligent CEO: RISC-V Cloud Compute Is Now Deployed in AI Data Centers",
+  "summary_en": "The CEO of Yixing Intelligent stated that RISC-V-based cloud computing capabilities have moved beyond conceptual stages and are now actively running in intelligent data centers. The statement highlights the practical deployment of RISC-V architecture for high-performance cloud workloads.",
+  "companies": [
+   "Yixing Intelligent"
+  ]
+ },
+ {
+  "id": "e340efc10e2e176b",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ueUF6Y2tqMW5qbTZ0NkhqVkptT3Z5dlpXZGdjd1Q5bGhHQnJhTkl2c3RqTThfSnJCSDNHcWJCcVU1OTJRZ0R0aWJCSjNqOWdLWWV0WDNEQQ?oc=5",
+  "title_cn": "一把划片刀背后的良率链路：崩边机理、刀具匹配与系统协同",
+  "date": "2026-12-24",
+  "sector": "Semiconductors",
+  "news_type": "Breakthrough",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "Yield Link Behind Dicing Blades: Chipping Mechanisms, Blade Matching, and System Synergy",
+  "summary_en": "An EEFocus article discussing yield optimization in semiconductor dicing. It covers chipping mechanisms, blade matching, and system synergy to improve wafer processing quality.",
+  "companies": []
+ },
+ {
   "id": "6e87449edbd4a404",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yS25PMUMwM25qMmZuLW9OSlVKT1BTMDNRUXNPQjJhNnVISWZmR2YtRFRrd0tIZnp1eHEyRTlNUU91bkF1TmNaMlJaZW9OUQ?oc=5",
   "title_cn": "小马智行获德国全境L4测试许可 2027年柏林推Robotaxi服务",
@@ -2439,6 +3366,39 @@
   "companies": []
  },
  {
+  "id": "67a9cc253b28fd7c",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRXZwRG13TzVwNEItRXN1ODlPSjczMjRjUWFJdVZ1Y0pBaHhoZ0tjTmxrVzJRRWJBVWlzRkw0aW9neGd4cXU3NlZiWDhzUQ?oc=5",
+  "title_cn": "从视频到拍戏：阿里与字节争夺 AI 导演权",
+  "date": "2026-12-24",
+  "sector": "AI",
+  "news_type": "Corporate",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "From Video to Filming: Alibaba and ByteDance Compete for AI Directorship",
+  "summary_en": "Alibaba and ByteDance are competing for leadership in the application of artificial intelligence within the film and video production industries. The article highlights their strategic efforts to utilize AI tools for directing and content creation, marking a shift from general video processing to complex filmmaking workflows.",
+  "companies": [
+   "Alibaba",
+   "ByteDance"
+  ]
+ },
+ {
+  "id": "3f68bbd11ba21495",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMl9rRk1wWlhLMzBGWG4wZDFhVGtJejVNSjFjSXVVYnA5Q25hSjNhSjVudEt3d01MSmhLRGMxaWRzelRQcWNJSUlvT3k4TVpTUWRPa0dXekFWRFZfU0w1Ykh5SE9nOHFZVkxVT3pHVzQ3S0dMS2p4dmZta21yOVhhTjNVbmY0WkFySWcwdDZzaWNzUEM1Unl5czdR?oc=5",
+  "title_cn": "量启新程·智产共生——2026量子产业大会在上海举行",
+  "date": "2026-12-23",
+  "sector": "Quantum",
+  "news_type": "Corporate",
+  "source_domain": "xinhuanet.com",
+  "source_cn": "新华网",
+  "source_en": "Xinhua",
+  "source_tier": 1,
+  "title_en": "2026 Quantum Industry Conference Held in Shanghai",
+  "summary_en": "The 2026 Quantum Industry Conference was held in Shanghai. The event, themed 'Starting a New Journey in Quantum: Intelligent and Industrial Symbiosis', convened stakeholders to discuss developments in the quantum sector.",
+  "companies": []
+ },
+ {
   "id": "ec5f192272833fa9",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wSHowWFFrODhGRkJMR1RIV3ViaDVIN0VtVi00a1MtbDBPZDBiNmthWnBVSmRyRVlkMGxycVpiOXl2QWtYWnRYNERYRHRtX2NJa19wb2IxX3VZS2dSZ2haLQ?oc=5",
   "title_cn": "阿斯麦回应美国芯片出口管制新法案：产能扩张计划不变，“替代技术或加速”",
@@ -2789,6 +3749,23 @@
   ]
  },
  {
+  "id": "48a36100d769c03e",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoekZra1VpSU1TOWNtUUg0Z2xFX2VfbXhNX2ZvZjZxd3g4SGF5MmFaOEVoaEdMVktZTkpBQVF6ZU1Kb2hIaFFubmJKaTZCRWdoMTg0Qg?oc=5",
+  "title_cn": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+  "date": "2026-12-23",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Wuyuan Tech Launches TensorAxiom to Advance Industrial Simulation into the Era of General Physics Foundation Models",
+  "summary_en": "Wuyuan Tech released TensorAxiom, a new model aimed at advancing industrial simulation. The release positions the company's technology as a step toward general physics foundation models for industrial applications.",
+  "companies": [
+   "Wuyuan Tech"
+  ]
+ },
+ {
   "id": "b5c1168f26500b06",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbjBVOWZhNldaZm5ET0tFTUotZXdMSTNURUJMN2xKdTNMd1JRZjVDVS1fc095RE9sV1BNQm5wZGxkZ0Rtd18zazUzbHNpOU85ZEhBcHhha2JNTy15aE9OSmd0dFpseHdneVZ0dmh4a0U3MTJ0RmYzbnNJRW9qSHZqOA?oc=5",
   "title_cn": "医药行业产业研究周报：机器人物理任务时长提10倍，AI爆发直击CXO人效瓶颈",
@@ -2803,6 +3780,23 @@
   "summary_en": "A weekly industry report by ByDrug discusses two trends: a tenfold increase in robot physical task duration and the impact of AI on improving efficiency within the Contract Research and Development Organization (CXO) sector. The article analyzes how these technological advancements address operational bottlenecks in the pharmaceutical research and development supply chain.",
   "companies": [
    "ByDrug"
+  ]
+ },
+ {
+  "id": "af38254d5d3a9f73",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sdjJndEJ2WmdMYmFIbjBBeWsyaE9DTzhXajNYV3Z5QzlFOEFEb05WR082U184am5fb2NBWU1GSDhNNW5qbkZzUHhPSDdrODRjM0hFRzBXRGMwOHFXN0wtZ1NhTTExdWh0ODl4SjBhaUFBeTBKc1J2d2ROdmMyQQ?oc=5",
+  "title_cn": "In Vivo CAR-T：递送定身价，临床定格局？",
+  "date": "2026-12-23",
+  "sector": "Biotech",
+  "news_type": "Breakthrough",
+  "source_domain": "pharmcube.com",
+  "source_cn": "医药魔方",
+  "source_en": "PharmCube",
+  "source_tier": 2,
+  "title_en": "In Vivo CAR-T: Delivery Determines Value, Clinical Trials Determine Landscape",
+  "summary_en": "PharmCube analyzes the in vivo CAR-T cell therapy landscape, highlighting that delivery technology determines market valuation while clinical trial outcomes define industry structure. The article discusses the strategic importance of efficient delivery systems for CAR-T therapies and how clinical progress shapes competitive positioning.",
+  "companies": [
+   "PharmCube"
   ]
  },
  {
@@ -3099,6 +4093,21 @@
   "companies": []
  },
  {
+  "id": "9d9dc1d2dd6f9ab6",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51cGp6bFdiVnRWZEE4Q0R5el93Mk1WV0ZyR3V5SUhITFhNMjZXZWVpWm9OMmlET0VrMzItUGhEajRLdGJheE1LWDdRS3A3bGRteVE?oc=5",
+  "title_cn": "开关二极管反向漏电流高低温漂移特性与工况评估方法",
+  "date": "2026-12-23",
+  "sector": "Semiconductors",
+  "news_type": "Breakthrough",
+  "source_domain": "eefocus.com",
+  "source_cn": "与非网",
+  "source_en": "EEFocus",
+  "source_tier": 2,
+  "title_en": "High and Low Temperature Drift Characteristics and Operating Condition Evaluation Method for Reverse Leakage Current of Switching Diodes",
+  "summary_en": "The article discusses the high and low-temperature drift characteristics of reverse leakage current in switching diodes and proposes an evaluation method for operating conditions. It addresses technical parameters relevant to semiconductor device reliability and performance analysis under varying thermal environments.",
+  "companies": []
+ },
+ {
   "id": "0cabf263dfecf8ac",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DdERaVUoyYlVHMXpMX0pUNl90ZW4zOFBrV29UV25Ea2ZTTC0yeTFTZjh5TTRvQ2ZXNUNpb3F6ZHdWQUxLQmZzYg?oc=5",
   "title_cn": "Kimi取消老套餐周额度限制，新老用户统一重置一周额度",
@@ -3148,6 +4157,25 @@
   "companies": [
    "NIO",
    "CATL"
+  ]
+ },
+ {
+  "id": "fa1164f2a3b5da4d",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96SEt3TjlOZ2FHV0NtbXlURm5Va0J1ZDZhRnhBOVYwMXJLLS1FTzRSc1ZTNUJYM3Z6QjJMby1DMGJhNTNSQW5ab0R4Yk5hUQ?oc=5",
+  "title_cn": "面壁智能发布MiniCPM-o5.5，350亿参数全模态智能体多项评测超豆包Gemini",
+  "date": "2026-12-23",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "d1ev.com",
+  "source_cn": "第一电动网",
+  "source_en": "D1EV",
+  "source_tier": 2,
+  "title_en": "Wallbox AI Releases MiniCPM-o5.5, 35B-Parameter Multimodal Agent Surpasses Doubao and Gemini in Benchmarks",
+  "summary_en": "Wallbox AI released MiniCPM-o5.5, a 35-billion parameter multimodal agent. The company claims the model outperforms ByteDance's Doubao and Google's Gemini across multiple benchmark tests.",
+  "companies": [
+   "Wallbox AI",
+   "ByteDance",
+   "Google"
   ]
  },
  {
@@ -3481,6 +4509,23 @@
   "title_en": "Computing Power Demand Remains Strong; Financial Leasing Firms Accelerate Infrastructure Layout",
   "summary_en": "Financial leasing companies are accelerating investments in computing power infrastructure as demand remains in a high prosperity cycle. The article highlights the sector's growth and the strategic entry of financial leasing firms into this capital-intensive industry.",
   "companies": []
+ },
+ {
+  "id": "f0973f54453b19e8",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNVhEQzJyTUwtYWRvcGJicENOcmQ2cnZyNlRQSWFsVWpBb2VLZXFEckZTZ2dVU2hiUnZtRnlCTWNQbGd1dV83cWE5Yjhoa0hDN0VLcUtUUVZsLW8?oc=5",
+  "title_cn": "腾讯云：大模型服务平台TokenHub将对联网搜索版本进行合并 联网搜索价格下调至4元/千次",
+  "date": "2026-12-23",
+  "sector": "AI",
+  "news_type": "Product",
+  "source_domain": "36kr.com",
+  "source_cn": "36氪",
+  "source_en": "36Kr",
+  "source_tier": 2,
+  "title_en": "Tencent Cloud TokenHub to Merge Online Search Versions, Price Cuts to 4 RMB per 1k Calls",
+  "summary_en": "Tencent Cloud announced that its large model service platform, TokenHub, will merge different online search API versions. As part of this consolidation, the pricing for online search capabilities is being reduced to 4 RMB per 1,000 calls.",
+  "companies": [
+   "Tencent Cloud"
+  ]
  },
  {
   "id": "6551f7f9d7694bcb",
@@ -3937,6 +4982,23 @@
   "summary_en": "Eastern Sunshine (Dongyangguang) Future Lab has released standardized high-definition datasets intended to serve as training materials for dexterous manipulation tasks. The release aims to advance capabilities in robotic hand control and embodied AI, potentially marking a significant milestone in the field.",
   "companies": [
    "Eastern Sunshine"
+  ]
+ },
+ {
+  "id": "90b7fef9a2881b04",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TVWY3RnJldmZyZlZ0ZHpDNTByTW4yR3ZCNVM1OF9hSmRLcDFJaGRCVzQ5WFVBV1pEQXNwckx6a2xWbkllTUs1TGNPMU1xcjlVRWk4YQ?oc=5",
+  "title_cn": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+  "date": "2026-12-22",
+  "sector": "Robotics",
+  "news_type": "Product",
+  "source_domain": "qbitai.com",
+  "source_cn": "量子位",
+  "source_en": "QbitAI",
+  "source_tier": 2,
+  "title_en": "Li Qing Intelligence Releases Litchi World to Expand Robot Training Environments",
+  "summary_en": "Li Qing Intelligence launched Litchi World, a platform designed to expand robot training environments dynamically according to specific tasks. The release aims to enhance the adaptability and efficiency of robotic systems by providing scalable simulation conditions.",
+  "companies": [
+   "Li Qing Intelligence"
   ]
  },
  {
